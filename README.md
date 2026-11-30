@@ -8,6 +8,8 @@ Compare Linux package evidence and support windows, then keep a migration plan.
 Browse captured desktop apps, media tools, backup utilities, developer software and servers, then compare their package evidence across indexed Linux releases. Search and filter the app and distribution pickers; arbitrary valid Repology project identifiers still work through the cached gateway. Rolling releases and Debian’s development branch are labelled separately from fixed releases. Official lifecycle dates, source coverage and dated migration notes travel with exported plans. Mint coverage is explicitly unverified; an Ubuntu base comparison is not Mint package evidence. Missing records do not prove absence, and older versions may have security backports.
 <!-- /coolcode:guide -->
 
+The [saved Linux server comparisons](https://coolcode.ca/distropilot/records/) combine release lifecycle dates with captured PHP, Python, PostgreSQL and nginx packages. The offline builder uses the same bundled catalogue as the app and updates the result sitemap with each successful build. Edit the selected release pairs in `scripts/build_results.py` to change the public comparisons. The links open the corresponding release choices in the interactive workbench.
+
 ## Use the comparison
 
 1. Search releases by name or release model and filter by distribution. Select up to six; selected-release chips remain visible while filtering. The initial Ubuntu, Debian and AlmaLinux choices are examples.

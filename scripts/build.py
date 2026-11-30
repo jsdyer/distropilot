@@ -9,6 +9,7 @@ import shutil
 import tempfile
 from urllib.parse import urlsplit
 
+from build_results import build_results
 from search_metadata import add_search_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -104,6 +105,8 @@ def build(root=ROOT):
             raise ValueError("Unresolved template placeholder in web/index.html")
         page = add_search_metadata(page, tool)
         index.write_text(page, encoding="utf-8")
+        if slug == "distropilot" and on_coolcode:
+            build_results(stage)
         version_assets(stage)
         (stage / ".nojekyll").touch()
         if output.exists():

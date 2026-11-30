@@ -96,4 +96,24 @@ $('forget').onclick=()=>{try{localStorage.removeItem(storageKey);status('Saved p
 $('export').onclick=()=>saveFile('distropilot-plan.json',JSON.stringify(plan(capture,selected,wishlist,notes),null,2),'application/json');
 $('csv').onclick=()=>saveFile('distropilot-versions.csv',csv(capture,selected,wishlist,notes),'text/csv');
 $('import').onchange=async()=>{try{const file=$('import').files[0];if(!file)return;if(file.size>4000000)throw new Error('Plan must be smaller than 4 MB.');apply(JSON.parse(await file.text()));}catch(error){status(error.message);}finally{$('import').value='';}};
-try{const response=await fetch('./data/catalogue.json');if(!response.ok)throw new Error('Published capture could not load. Try reloading.');capture=validateCapture(await response.json());apiBase=String(capture.config?.api_base||'');selected=(capture.config?.default_repositories||[]).filter(id=>capture.repositories.some(r=>r.id===id)).slice(0,limit('max_repositories',6,12));if(!selected.length)selected=[capture.repositories[0].id];wishlist=(capture.config?.default_projects||[]).filter(name=>capture.projects[name]).slice(0,limit('max_projects',30,100));if(!wishlist.length)wishlist=Object.keys(capture.projects).slice(0,4);render();$('workspace').hidden=false;status('Start with these releases and projects, or build your own comparison.');}catch(error){status(error.message);}
+try {
+  const response = await fetch('./data/catalogue.json');
+  if (!response.ok) throw new Error('Published capture could not load. Try reloading.');
+  capture = validateCapture(await response.json());
+  apiBase = String(capture.config?.api_base || '');
+  const repoIds = new Set(capture.repositories.map(repo => repo.id));
+  const selectionLimit = limit('max_repositories', 6, 12);
+  const requested = new URL(location.href).searchParams.get('releases') || '';
+  const linked = [...new Set(requested.slice(0, 240).split(','))].filter(id => repoIds.has(id));
+  const initial = linked.length ? linked : (capture.config?.default_repositories || []).filter(id => repoIds.has(id));
+  selected = initial.slice(0, selectionLimit);
+  if (!selected.length) selected = [capture.repositories[0].id];
+  wishlist = (capture.config?.default_projects || []).filter(name => capture.projects[name]).slice(0, limit('max_projects', 30, 100));
+  if (!wishlist.length) wishlist = Object.keys(capture.projects).slice(0, 4);
+  render();
+  $('workspace').hidden = false;
+  status('Start with these releases and projects, or build your own comparison.');
+  if (linked.length && location.hash === '#comparison-heading') $('comparison-heading').scrollIntoView();
+} catch (error) {
+  status(error.message);
+}
