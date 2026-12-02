@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T06:00:17Z",
+  "checked_at": "2026-12-02T10:43:19Z",
   "names": [
     "bash",
     "bind",
@@ -960,7 +960,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-01T05:59:02Z",
+          "published": "2026-12-02T06:05:43Z",
           "packages": {
             "bash": [
               {
@@ -1047,9 +1047,9 @@
               {
                 "epoch": "0",
                 "version": "3.9.25",
-                "release": "16.el9_9",
+                "release": "17.el9_9",
                 "arch": "x86_64",
-                "built": "2026-11-11T15:26:54Z"
+                "built": "2026-12-01T12:47:24Z"
               }
             ],
             "rsync": [
@@ -1110,7 +1110,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-01T05:59:37Z",
+          "published": "2026-12-02T06:05:33Z",
           "packages": {
             "bind": [
               {
@@ -1194,6 +1194,13 @@
             "mariadb-server": [
               {
                 "epoch": "3",
+                "version": "10.11.19",
+                "release": "1.module+el9.9.0+40518+de5bbe1c",
+                "arch": "x86_64",
+                "built": "2026-12-01T13:20:46Z"
+              },
+              {
+                "epoch": "3",
                 "version": "11.8.9",
                 "release": "2.module+el9.9.0+40502+2dfc0c0b",
                 "arch": "x86_64",
@@ -1205,13 +1212,6 @@
                 "release": "5.el9",
                 "arch": "x86_64",
                 "built": "2026-09-12T15:27:47Z"
-              },
-              {
-                "epoch": "3",
-                "version": "10.11.18",
-                "release": "1.module+el9.8.0+40232+a354f53a",
-                "arch": "x86_64",
-                "built": "2026-07-04T12:46:42Z"
               }
             ],
             "mod_ssl": [
@@ -1256,24 +1256,31 @@
             "nodejs": [
               {
                 "epoch": "1",
+                "version": "24.22.3",
+                "release": "1.module+el9.9.0+40520+184a53fb",
+                "arch": "x86_64",
+                "built": "2026-12-01T14:22:59Z"
+              },
+              {
+                "epoch": "1",
+                "version": "26.13.1",
+                "release": "1.module+el9.9.0+40521+c9da606b",
+                "arch": "x86_64",
+                "built": "2026-12-01T13:45:21Z"
+              },
+              {
+                "epoch": "1",
+                "version": "22.23.5",
+                "release": "1.module+el9.9.0+40519+47aaae31",
+                "arch": "x86_64",
+                "built": "2026-12-01T13:44:53Z"
+              },
+              {
+                "epoch": "1",
                 "version": "26.12.1",
                 "release": "2.module+el9.9.0+40425+093712cc",
                 "arch": "x86_64",
                 "built": "2026-11-11T18:25:28Z"
-              },
-              {
-                "epoch": "1",
-                "version": "24.22.1",
-                "release": "5.module+el9.8.0+40415+7892d564",
-                "arch": "x86_64",
-                "built": "2026-11-09T18:25:49Z"
-              },
-              {
-                "epoch": "1",
-                "version": "22.23.4",
-                "release": "2.module+el9.8.0+40414+05b896b7",
-                "arch": "x86_64",
-                "built": "2026-11-09T18:24:41Z"
               },
               {
                 "epoch": "1",
@@ -1420,6 +1427,27 @@
             "postgresql-server": [
               {
                 "epoch": "0",
+                "version": "13.23",
+                "release": "11.el9_9",
+                "arch": "x86_64",
+                "built": "2026-12-02T02:48:54Z"
+              },
+              {
+                "epoch": "0",
+                "version": "16.16",
+                "release": "1.module+el9.9.0+40523+330be0f8",
+                "arch": "x86_64",
+                "built": "2026-12-01T13:28:33Z"
+              },
+              {
+                "epoch": "0",
+                "version": "15.20",
+                "release": "1.module+el9.9.0+40522+1e4f0e07",
+                "arch": "x86_64",
+                "built": "2026-12-01T13:27:25Z"
+              },
+              {
+                "epoch": "0",
                 "version": "18.7",
                 "release": "1.module+el9.9.0+40509+3a153c5a",
                 "arch": "x86_64",
@@ -1431,13 +1459,6 @@
                 "release": "1.module+el9.9.0+40416+29f6ab55",
                 "arch": "x86_64",
                 "built": "2026-11-10T10:19:27Z"
-              },
-              {
-                "epoch": "0",
-                "version": "13.23",
-                "release": "9.el9_9",
-                "arch": "x86_64",
-                "built": "2026-09-29T12:03:43Z"
               },
               {
                 "epoch": "0",
@@ -1515,7 +1536,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-01T07:42:05Z",
+          "published": "2026-12-02T07:45:00Z",
           "packages": {
             "bash": [
               {
@@ -1665,7 +1686,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-01T07:41:38Z",
+          "published": "2026-12-02T07:44:32Z",
           "packages": {
             "bind": [
               {
@@ -1776,10 +1797,10 @@
             "nodejs": [
               {
                 "epoch": "1",
-                "version": "22.23.4",
-                "release": "1.el10_2",
+                "version": "22.23.5",
+                "release": "1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-11-09T13:27:39Z"
+                "built": "2026-12-01T13:36:06Z"
               }
             ],
             "php": [
@@ -1819,6 +1840,13 @@
               }
             ],
             "postgresql-server": [
+              {
+                "epoch": "0",
+                "version": "16.16",
+                "release": "1.el10_3",
+                "arch": "x86_64",
+                "built": "2026-12-01T13:10:38Z"
+              },
               {
                 "epoch": "0",
                 "version": "16.15",
