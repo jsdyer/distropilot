@@ -46,6 +46,18 @@ def main():
                 assert '3.50' in page.locator('#table-body').inner_text()
                 page.screenshot(path=str(screenshots/'desktop.png'),full_page=True)
                 page.set_viewport_size({'width':390,'height':844});assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth');page.screenshot(path=str(screenshots/'mobile.png'),full_page=True)
+                page.get_by_role('link',name='Compare AlmaLinux 10 and Rocky Linux 10 RPMs').click()
+                page.get_by_label('Find a package').fill('php-fpm')
+                assert page.locator('#rpm-rows tr:visible').count()==1
+                page.reload()
+                assert page.get_by_label('Find a package').input_value()=='php-fpm'
+                page.get_by_role('link', name='AlmaLinux 9 vs AlmaLinux 10', exact=True).click()
+                page.get_by_role('combobox', name='Show', exact=True).select_option('different')
+                assert page.locator('#rpm-rows tr:visible').count()>0
+                assert page.locator('#rpm-rows tr:visible:not([data-state="different"])').count()==0
+                page.get_by_label('Find a package').fill('q-no-such-rpm')
+                assert 'No package names' in page.locator('#rpm-count').inner_text()
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
                 assert not errors,errors;browser.close()
             print('Browser checks passed: searchable categories/releases, rolling policy, Mint coverage, extra project, safe source text, saved evidence, export, rate limit and mobile layout')
         finally:server.shutdown()

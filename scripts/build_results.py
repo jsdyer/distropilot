@@ -1,4 +1,5 @@
 """Publish selected package and support comparisons from the bundled capture."""
+from rpm_results import PAIRS, compare_rpms
 from html import escape
 import json
 from pathlib import Path
@@ -135,7 +136,12 @@ def build_results(output: Path):
         if result is not None:
             urls.append(write_page(directory, path, *result))
             links.append(f'<li><a href="{path}">{escape(result[0])}</a></li>')
-    description = "Compare web server package versions and release support dates across common Ubuntu LTS and Debian releases."
+    rpm_capture = json.loads((output / "data/rpm-packages.json").read_text())
+    for path in PAIRS:
+        result = compare_rpms(rpm_capture, path)
+        urls.append(write_page(directory, path, *result))
+        links.append(f'<li><a href="{path}">{escape(result[0])}</a></li>')
+    description = "Compare AlmaLinux and Rocky Linux RPMs from official repositories alongside web server package versions and release support dates across common Ubuntu LTS and Debian releases."
     body = f'<section><ul>{"".join(links)}</ul><p><a href="../">Compare other releases and packages in Distro Pilot</a>.</p></section>'
     urls.insert(0, write_page(directory, "", "Linux server package and support comparisons", description, body))
     if links:

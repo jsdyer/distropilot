@@ -532,7 +532,7 @@
     },
     {
       "label": "Other new releases",
-      "text": "AlmaLinux 10, Rocky Linux 10 and openSUSE Leap 16 have not been verified in the captured Repology repositories. They are not presented as package comparison choices. Absence from this tool does not mean the distribution or its packages are unavailable.",
+      "text": "AlmaLinux 10, Rocky Linux 10 and openSUSE Leap 16 have not been verified in the captured Repology repositories. The wishlist uses those indexed releases. Separate AlmaLinux and Rocky Linux RPM comparisons use vendor repository metadata for versions 9 and 10.",
       "source": "https://repology.org/repositories/statistics",
       "reviewed_on": "2026-11-25"
     }

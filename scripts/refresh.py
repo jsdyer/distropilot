@@ -141,9 +141,12 @@ def write_json(path, value):
 
 
 def main():
+    from rpm_snapshot import collect_rpms
+    rpm_capture = collect_rpms()
     data=collect(json.loads((ROOT/'config/catalogue.json').read_text()))
     encoded=(json.dumps(data,ensure_ascii=False,indent=2)+'\n').encode()
     # All network and validation work is complete before either publication file changes.
+    write_json(ROOT/'web/data/rpm-packages.json',rpm_capture)
     write_json(ROOT/'web/data/catalogue.json',data)
     write_json(ROOT/'web/data/status.json',{'checked_at':data['checked_at'],'count':len(data['projects']),'repository_count':len(data['repositories']),'sha256':sha256(encoded).hexdigest()})
     print(f"Checked {len(data['projects'])} projects and {len(data['repositories'])} configured releases")

@@ -5,10 +5,12 @@ Compare Linux package evidence and support windows, then keep a migration plan.
 **Use it:** https://coolcode.ca/distropilot/ · **Source:** https://github.com/jsdyer/distropilot
 
 <!-- coolcode:guide -->
-Browse captured desktop apps, media tools, backup utilities, developer software and servers, then compare their package evidence across indexed Linux releases. Search and filter the app and distribution pickers; arbitrary valid Repology project identifiers still work through the cached gateway. Rolling releases and Debian’s development branch are labelled separately from fixed releases. Official lifecycle dates, source coverage and dated migration notes travel with exported plans. Mint coverage is explicitly unverified; an Ubuntu base comparison is not Mint package evidence. Missing records do not prove absence, and older versions may have security backports.
+Browse captured desktop apps, media tools, backup utilities, developer software and servers, then compare their package evidence across indexed Linux releases. Search and filter the app and distribution pickers; arbitrary valid Repology project identifiers still work through the cached gateway. For Enterprise Linux migrations, compare exact RPM names across AlmaLinux 9 and 10 or Rocky Linux 9 and 10 using vendor BaseOS and AppStream indexes. Filter upstream-version differences or packages observed on one side. Rolling releases and Debian’s development branch are labelled separately from fixed releases. Official lifecycle dates, source coverage and dated migration notes travel with exported plans. Mint coverage is explicitly unverified; an Ubuntu base comparison is not Mint package evidence. Missing records do not prove absence, and older versions may have security backports.
 <!-- /coolcode:guide -->
 
 The [saved Linux server comparisons](https://coolcode.ca/distropilot/records/) combine release lifecycle dates with captured PHP, Python, PostgreSQL and nginx packages. The offline builder uses the same bundled catalogue as the app and updates the result sitemap with each successful build. Edit the selected release pairs in `scripts/build_results.py` to change the public comparisons. The links open the corresponding release choices in the interactive workbench.
+
+The [official RPM comparison](https://coolcode.ca/distropilot/records/almalinux-10-vs-rocky-linux-10-rpm-packages/) also includes [AlmaLinux 9 vs 10](https://coolcode.ca/distropilot/records/almalinux-9-vs-10-rpm-packages/) and [Rocky Linux 9 vs 10](https://coolcode.ca/distropilot/records/rocky-linux-9-vs-10-rpm-packages/). Its published tables work without JavaScript. Filters save the package query and comparison mode in the URL. The RPM lookup reads the vendors’ own x86_64 BaseOS and AppStream indexes and includes x86_64 and noarch builds. Each section retains the most recently built binary RPM for each upstream line, grouped by the first two dot-separated version components. Expand a cell to see additional lines. DNF can resolve a different build because of module selection, priorities and dependencies. The upstream-version filter compares only RPM version fields, excluding epoch and distribution revision. A one-sided result applies only to the checked repositories and exact binary name.
 
 ## Use the comparison
 
@@ -40,7 +42,7 @@ The maintained catalogue currently contains **64 projects, 20 repository choices
 | Alpine | 3.22, 3.23, 3.24 | Daily main-repository end dates |
 | Void Linux | x86_64 repository | Rolling; repository scope is explicit |
 
-Linux Mint, AlmaLinux 10, Rocky Linux 10 and openSUSE Leap 16 are not presented as selectable package evidence because index coverage was not established in the verified responses. The app includes visible coverage notes, rather than inventing repository IDs. [Mint’s official release list](https://www.linuxmint.com/download_all.php) identifies Ubuntu 24.04 as the Mint 22.x base, Ubuntu 22.04 as the Mint 21.x base and Debian 13 as the LMDE 7 base; these base repositories do not cover Mint-specific packages. Recheck the source before adding a new ID.
+Linux Mint, AlmaLinux 10, Rocky Linux 10 and openSUSE Leap 16 are not presented in the Repology release picker because index coverage was not established in the verified responses. The app includes visible coverage notes, rather than inventing repository IDs. [Mint’s official release list](https://www.linuxmint.com/download_all.php) identifies Ubuntu 24.04 as the Mint 22.x base, Ubuntu 22.04 as the Mint 21.x base and Debian 13 as the LMDE 7 base; these base repositories do not cover Mint-specific packages. Recheck the source before adding a new ID.
 
 Rolling-policy sources: [Arch](https://archlinux.org/about/), [openSUSE](https://get.opensuse.org/desktop/), [Void](https://voidlinux.org/). [Debian sid](https://www.debian.org/releases/sid/) is a development branch whose security updates are not managed by the Debian security team. The reviewed [Leap 15.6 EOL](https://calendar.opensuse.org/teams/product-schedule/events/leap-15-6-eol) is included for migration planning, not as a current supported release.
 
@@ -53,6 +55,8 @@ No API key is required in this repository. Live project lookups use `https://coo
 The app fetches its published capture from this site. Selection, notes and imported plans stay on the visitor's device. Explicit saved plans use `coolcode:distropilot:plan` in localStorage. The standard CoolCode aggregate visit counter also runs. No private API key belongs in `web/`, repository variables, generated JSON or frontend code.
 
 ## Expand or customize
+
+Edit `config/rpm-packages.json` to change the exact binary names or vendor base paths in the RPM snapshot. Each source must provide gzip primary XML with a SHA-256 checksum in its repomd index. Each daily check verifies the advertised digest, sizes and record count before replacing the previous capture. A package search does not send the query to a vendor.
 
 Edit `config/catalogue.json`:
 

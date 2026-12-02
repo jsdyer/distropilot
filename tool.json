@@ -1,7 +1,7 @@
 {
   "id": "distropilot",
   "title": "Distro Pilot",
-  "description": "Compare Linux package versions and support windows, then save a migration plan.",
+  "description": "Compare Linux package versions and support dates, including official AlmaLinux and Rocky Linux RPMs, and save a migration plan.",
   "category": "projects",
   "tags": [
     "linux",
@@ -17,7 +17,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "Repology package captures and official distro lifecycle dates; live project lookups use a cached gateway.",
+    "detail": "Repology package captures, distribution lifecycle dates and official AlmaLinux and Rocky Linux RPM indexes. Additional project lookups use a cached gateway.",
     "cadence": "Daily",
     "probes": [
       {

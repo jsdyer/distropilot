@@ -1,0 +1,16 @@
+{
+  "releases": {
+    "alma9": {"label": "AlmaLinux 9", "base": "https://repo.almalinux.org/almalinux/9/"},
+    "alma10": {"label": "AlmaLinux 10", "base": "https://repo.almalinux.org/almalinux/10/"},
+    "rocky9": {"label": "Rocky Linux 9", "base": "https://dl.rockylinux.org/pub/rocky/9/"},
+    "rocky10": {"label": "Rocky Linux 10", "base": "https://dl.rockylinux.org/pub/rocky/10/"}
+  },
+  "names": [
+    "bash", "bind", "buildah", "cockpit", "container-selinux", "crun", "curl",
+    "dnf", "dovecot", "firewalld", "gcc", "git", "glibc", "httpd", "kernel",
+    "mariadb-server", "mod_ssl", "nginx", "nodejs", "openssh-server", "openssl",
+    "php", "php-fpm", "php-mysqlnd", "podman", "postgresql-server",
+    "python3", "redis", "rsync", "samba", "sqlite", "systemd", "tar",
+    "tmux", "valkey", "vim-enhanced", "wget", "xfsprogs"
+  ]
+}
