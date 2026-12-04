@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T10:34:31Z",
+  "checked_at": "2026-12-04T17:15:26Z",
   "names": [
     "bash",
     "bind",
@@ -214,7 +214,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-04T09:39:01Z",
+          "published": "2026-12-04T12:58:13Z",
           "packages": {
             "bind": [
               {
@@ -282,17 +282,17 @@
             "mariadb-server": [
               {
                 "epoch": "3",
+                "version": "10.11.19",
+                "release": "1.module_el9.9.0+381+cccd967a",
+                "arch": "x86_64",
+                "built": "2026-12-04T11:25:45Z"
+              },
+              {
+                "epoch": "3",
                 "version": "11.8.9",
                 "release": "2.module_el9.9.0+372+04010ccf",
                 "arch": "x86_64",
                 "built": "2026-11-26T14:36:18Z"
-              },
-              {
-                "epoch": "3",
-                "version": "10.11.18",
-                "release": "1.module_el9.8.0+315+b08bed7e.alma.1",
-                "arch": "x86_64",
-                "built": "2026-09-18T20:52:19Z"
               },
               {
                 "epoch": "3",
@@ -781,7 +781,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-03T16:23:41Z",
+          "published": "2026-12-04T13:01:43Z",
           "packages": {
             "bind": [
               {
