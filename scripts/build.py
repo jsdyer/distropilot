@@ -67,6 +67,12 @@ def version_assets(stage):
     references = re.compile(r"([\"'])(\./[^\"'?]+)\1")
     for path in [stage / "index.html", *stage.glob("*.mjs")]:
         path.write_text(references.sub(local_reference, path.read_text(encoding="utf-8")), encoding="utf-8")
+    comparison = stage / "records/install-images/index.html"
+    if comparison.exists():
+        text = comparison.read_text(encoding="utf-8")
+        for asset in ("style.css", "images.css", "images.mjs"):
+            text = text.replace(f'../../{asset}"', f'../../{asset}?v={version}"')
+        comparison.write_text(text, encoding="utf-8")
     return version
 
 

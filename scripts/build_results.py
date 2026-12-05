@@ -1,4 +1,5 @@
 """Publish selected package and support comparisons from the bundled capture."""
+import images
 from rpm_results import PAIRS, compare_rpms
 from html import escape
 import json
@@ -116,7 +117,7 @@ def comparison(capture, releases):
       <p>The dates come from <a href="https://salsa.debian.org/debian/distro-info-data">Debian’s distro-info-data</a>. Extended maintenance can have different package and architecture coverage. Ubuntu ESM requires an eligible subscription.</p>
       <p><a href="../../?releases={selection}#comparison-heading">Open this release pair in Distro Pilot</a> · <a href="../">See more package comparisons</a></p>
     </section>
-    <section><h2>Test the migration</h2>
+    <section><h2>Test the migration</h2><p><a href="../install-images/?release={first["id"]}&amp;other={second["id"]}">Look for installer images in Open Seed</a></p>
       <p>Capture the packages and versions your application actually depends on, then test the migration using a copy of the application and data. If you deploy with containers, use <a href="/composediff/">Compose Diff</a> to review the configuration changes.</p>
     </section>"""
     return heading, description, body
@@ -127,8 +128,8 @@ def build_results(output: Path):
     repositories = {r["id"]: r for r in capture["repositories"]}
     directory = output / "records"
     directory.mkdir()
-    urls = []
-    links = []
+    urls = [write_page(directory, images.PATH, images.TITLE, images.INTRO, images.body(capture))]
+    links = [f'<li><a href="{images.PATH}">{images.TITLE}</a></li>']
     for path, keys in COMPARISONS.items():
         if not all(key in repositories for key in keys):
             continue

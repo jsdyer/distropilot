@@ -1,14 +1,19 @@
 {
   "id": "distropilot",
   "title": "Distro Pilot",
-  "description": "Compare Linux package versions and support dates, including official AlmaLinux and Rocky Linux RPMs, and save a migration plan.",
+  "description": "Compare Linux packages, release support and installer download sizes. Explore AlmaLinux and Rocky Linux RPMs or save a migration plan.",
   "category": "projects",
   "tags": [
     "linux",
     "distributions",
     "packages",
     "migration",
-    "support"
+    "support",
+    "Open Seed",
+    "Debian",
+    "Ubuntu",
+    "Arch Linux",
+    "installer size"
   ],
   "icon": "server-cog",
   "url": "/distropilot/",

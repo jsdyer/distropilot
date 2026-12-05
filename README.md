@@ -5,8 +5,14 @@ Compare Linux package evidence and support windows, then keep a migration plan.
 **Use it:** https://coolcode.ca/distropilot/ · **Source:** https://github.com/jsdyer/distropilot
 
 <!-- coolcode:guide -->
-Browse captured desktop apps, media tools, backup utilities, developer software and servers, then compare their package evidence across indexed Linux releases. Search and filter the app and distribution pickers; arbitrary valid Repology project identifiers still work through the cached gateway. For Enterprise Linux migrations, compare exact RPM names across AlmaLinux 9 and 10 or Rocky Linux 9 and 10 using vendor BaseOS and AppStream indexes. Filter upstream-version differences or packages observed on one side. Rolling releases and Debian’s development branch are labelled separately from fixed releases. Official lifecycle dates, source coverage and dated migration notes travel with exported plans. Mint coverage is explicitly unverified; an Ubuntu base comparison is not Mint package evidence. Missing records do not prove absence, and older versions may have security backports.
+Try Debian netinst and GNOME live at the same connection speed. Switch to Ubuntu desktop and server or compare Arch with Debian. Pick a package to check the release repository and open the exact image in Open Seed for its publisher and verification links. For a server migration, compare the official AlmaLinux and Rocky Linux RPM indexes.
 <!-- /coolcode:guide -->
+
+## Compare installers with Open Seed
+
+[Compare two Linux images](https://coolcode.ca/distropilot/records/install-images/). The visitor’s browser reads the two existing catalogues on coolcode.ca. The offline build needs only Distro Pilot. The comparison matches Debian major versions, Ubuntu series (including base-only flavour matches) and rolling Arch. It never infers an ISO manifest, architecture coverage or flavour support from package records. Unknown images remain selectable. Missing image IDs show a notice when a new point release replaces an old one.
+
+To add a filename convention, extend `series` in `web/images-model.mjs` with the exact repository ID convention, test an unfamiliar and an unmatched release, and check its coverage notes. Add named pairs in `presets` and speed choices in `speeds` and the Open Seed selector. Presets choose the last matching filename in numeric order. Links to specific images use the Open Seed record ID. To test the join locally serve both built projects at their own URL prefixes, including /openseed/data/catalogue.json. The smoke test uses a small substitute catalogue. The ordinary build, tests and main deployment below also update this page and sitemap. No extra collection runs.
 
 The [saved Linux server comparisons](https://coolcode.ca/distropilot/records/) combine release lifecycle dates with captured PHP, Python, PostgreSQL and nginx packages. The offline builder uses the same bundled catalogue as the app and updates the result sitemap with each successful build. Edit the selected release pairs in `scripts/build_results.py` to change the public comparisons. The links open the corresponding release choices in the interactive workbench.
 

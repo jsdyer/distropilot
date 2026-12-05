@@ -64,6 +64,10 @@ function render() {
   $('release-limit').textContent=`Compare up to ${limit('max_repositories',6,12)}`; $('project-count').textContent=`${wishlist.length} / ${limit('max_projects',30,100)} projects`;
   options('release-family',[...new Set(capture.repositories.map(r=>r.family))].sort(),'All distributions',value=>families[value]||value);
   options('software-category',[...new Set(Object.values(capture.projects).map(p=>p.category||'Other'))].sort(),'All categories');
+  const choices=new URLSearchParams({release:selected[0]});
+  if(selected[1])choices.set('other',selected[1]);
+  $('find-images').href='./records/install-images/?'+choices;
+  $('find-images').textContent='Look for Open Seed installers for '+selected.slice(0,2).map(id=>capture.repositories.find(r=>r.id===id).label).join(' and ');
   renderReleases();renderProjects();
   $('coverage-notes').replaceChildren(...capture.coverage_notes.map(note=>{const p=node('p');p.append(node('strong',note.label+': '),document.createTextNode(note.text));if(note.source){const link=node('a',' Official source ↗');link.href=note.source;link.target='_blank';link.rel='noopener';p.append(link);}if(note.reviewed_on)p.append(node('small',' Reviewed '+note.reviewed_on));return p;}));
   if(!capture.coverage_notes.length)$('coverage-notes').append(node('p','This older capture has no additional coverage notes. Its original release choices and dates are preserved.'));
@@ -109,6 +113,8 @@ try {
   selected = initial.slice(0, selectionLimit);
   if (!selected.length) selected = [capture.repositories[0].id];
   wishlist = (capture.config?.default_projects || []).filter(name => capture.projects[name]).slice(0, limit('max_projects', 30, 100));
+  const project = new URL(location.href).searchParams.get('project');
+  if (Object.hasOwn(capture.projects,project)) wishlist = [project,...wishlist.filter(name=>name!==project)].slice(0,limit('max_projects',30,100));
   if (!wishlist.length) wishlist = Object.keys(capture.projects).slice(0, 4);
   render();
   $('workspace').hidden = false;

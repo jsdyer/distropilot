@@ -74,6 +74,18 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(f'https://coolcode.ca/report/?tool={slug}' in page, enabled)
                 self.assertNotIn("{{", page)
 
+    def test_installer_connection_has_a_canonical_page_and_static_explanation(self):
+        build(self.root)
+        stage = self.root / "dist"
+        route = "records/install-images/"
+        url = "https://coolcode.ca/distropilot/" + route
+        page = (stage / route / "index.html").read_text()
+        self.assertIn('rel="canonical" href="' + url + '"', page)
+        self.assertIn(url, (stage / 'sitemap.xml').read_text())
+        self.assertIn('/openseed/linux-torrents/', page)
+        self.assertIn('images.mjs?v=', page)
+        self.assertIn('install-images/', (stage / 'records/index.html').read_text())
+
     def test_url_matches_tool_id(self):
         self.edit(url="/different/")
         with self.assertRaises(ValueError): metadata(self.root)

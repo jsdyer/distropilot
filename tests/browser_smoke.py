@@ -58,6 +58,37 @@ def main():
                 page.get_by_label('Find a package').fill('q-no-such-rpm')
                 assert 'No package names' in page.locator('#rpm-count').inner_text()
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                images=[
+                    dict(id='debian:test',kind='Linux',title='debian-13.8.0-amd64-netinst.iso',size_bytes=800000000),
+                    dict(id='live',kind='Linux',title='debian-live-13.8.0-amd64-gnome.iso',size_bytes=4000000000),
+                    dict(id='unknown',kind='Linux',title='Other image',size_bytes=None)]
+                for image in images:
+                    image.update(checked_at='2026-12-03',availability='available')
+                page.route('**/openseed/data/catalogue.json',lambda route:route.fulfill(json=dict(checked_at='2026-12-03',items=images)))
+                path=f'http://127.0.0.1:{server.server_port}/distropilot/records/install-images/'
+                page.goto(path+'?a=debian%3Atest&speed=3000')
+                page.wait_for_selector('#pair-chart article')
+                assert page.locator('#a').input_value()=='debian:test'
+                assert page.locator('#speed').input_value()=='3000'
+                page.get_by_role('button',name='Debian netinst vs GNOME').click()
+                assert '5×' in page.inner_text('#difference')
+                page.locator('#speed').select_option('0.056')
+                assert 'speed=0.056' in page.locator('#pair-chart a').first.get_attribute('href')
+                page.locator('#b').select_option('unknown')
+                page.reload()
+                page.wait_for_selector('#pair-chart article')
+                assert 'No matching' in page.inner_text('#pair-chart')
+                assert 'missing' in page.inner_text('#difference')
+                page.locator('#compare summary').click()
+                page.set_viewport_size({'width':320,'height':800})
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                page.goto(path+'?a=replaced')
+                page.wait_for_selector('#pair-chart article')
+                assert 'no longer listed' in page.inner_text('#notice')
+                page.route('**/openseed/data/catalogue.json',lambda route:route.fulfill(status=503))
+                page.reload()
+                page.get_by_text('The two catalogues could not be compared.',exact=False).wait_for()
+                assert page.locator('#compare').is_hidden()
                 assert not errors,errors;browser.close()
             print('Browser checks passed: searchable categories/releases, rolling policy, Mint coverage, extra project, safe source text, saved evidence, export, rate limit and mobile layout')
         finally:server.shutdown()
