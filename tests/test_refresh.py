@@ -1,3 +1,5 @@
+from datetime import datetime, timezone
+from urllib.error import HTTPError, URLError
 import json
 from pathlib import Path
 import sys
@@ -6,6 +8,30 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from refresh import collect, normalized_packages, lifecycle, alma_lifecycle, table_lifecycle
 
 class RefreshTests(unittest.TestCase):
+    def test_timeout_switches_to_gateway_and_keeps_each_original_timestamp(self):
+        config = dict(projects=['one', 'two'], repositories=[dict(id='arch', family='arch')],
+                      default_projects=[], default_repositories=[], max_projects=30, max_repositories=6,
+                      api_base='https://example.org/api/distropilot')
+        now = datetime(2026, 1, 2, 1, tzinfo=timezone.utc)
+        stamp = '2026-01-01T23:00:00.123Z'
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if 'repology.org' in url:
+                raise URLError(TimeoutError('handshake'))
+            return json.dumps(dict(fetched_at=stamp, data=[dict(repo='arch', version='1')]))
+        run = lambda: collect(config, fetcher=fetch, sleep=lambda _: None, clock=lambda: now)
+        result = run()
+        self.assertEqual(len(calls), 3)
+        self.assertEqual(calls[-1], config['api_base'] + '/project?name=two')
+        self.assertEqual(result['projects']['one']['checked_at'], stamp)
+        for stamp in ('2025-12-31T00:00:00Z', '2026-01-03T00:00:00Z', None):
+            with self.assertRaises(ValueError):
+                run()
+        with self.assertRaises(HTTPError):
+            collect(config, fetcher=lambda url: (_ for _ in ()).throw(HTTPError(url, 429, 'wait', {}, None)))
+
+
     def test_lifecycle_dates_validate_and_unknown_fields_do_not_publish(self):
         rows='series,release,eol,arbitrary\n'+''.join(f'x{i},2020-01-01,2030-02-01,secret\n' for i in range(5))
         result=lifecycle(rows.encode(),'debian')

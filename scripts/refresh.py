@@ -10,6 +10,8 @@ from pathlib import Path
 import re
 import tempfile
 import time
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -94,7 +96,28 @@ def table_lifecycle(raw, family, series):
     raise ValueError(f'{family} {series} lifecycle row missing')
 
 
-def collect(config, fetcher=fetch, sleep=time.sleep, now=None):
+def relay_project(base, name, fetcher, clock, sleep):
+    """Use the same bounded Repology feed as live lookups, retaining its original date."""
+    url = base.rstrip('/') + '/project?name=' + quote(name, safe='')
+    try:
+        raw = fetcher(url)
+    except HTTPError as exc:
+        # The shared gateway can briefly be serving another visitor. Respect longer limits.
+        if exc.code != 429 or not exc.headers or exc.headers.get('Retry-After') not in ('1', '2'):
+            raise
+        sleep(2)
+        raw = fetcher(url)
+    result = json.loads(raw)
+    stamp = result.get('fetched_at') if isinstance(result, dict) else None
+    if not isinstance(stamp, str) or not stamp.endswith('Z'):
+        raise ValueError(f'Missing UTC Repology retrieval time for {name}')
+    age = (clock() - datetime.fromisoformat(stamp)).total_seconds()
+    if not 0 <= age <= 6 * 3600:
+        raise ValueError(f'Out-of-window Repology response for {name}: {stamp}')
+    return result['data'], stamp
+
+
+def collect(config, fetcher=fetch, sleep=time.sleep, now=None, clock=lambda: datetime.now(timezone.utc)):
     projects=config['projects'];repos=config['repositories']
     if not projects or len(projects)>100 or len(set(projects))!=len(projects) or not all(SLUG.fullmatch(x) for x in projects): raise ValueError('Invalid configured projects')
     repo_ids={r['id'] for r in repos}
@@ -117,16 +140,31 @@ def collect(config, fetcher=fetch, sleep=time.sleep, now=None):
         row['lifecycle_basis']='fetched' if repo['family'] in sources and repo.get('release_model')!='development' else 'reviewed'
         final_repos.append(row)
     results={};coverage=set()
+    relay = False
     for index, name in enumerate(projects):
         if index: sleep(1.25)
-        rows=json.loads(fetcher('https://repology.org/api/v1/project/'+name))
+        stamp = now
+        if not relay:
+            try:
+                rows = json.loads(fetcher('https://repology.org/api/v1/project/'+name))
+            except (URLError, TimeoutError) as exc:
+                # Never retry an explicit refusal, rate limit or malformed source via the relay.
+                if isinstance(exc, HTTPError) or not config.get('api_base'):
+                    raise
+                print(f'Repology connection failed on {name} ({exc}). Checking the CoolCode gateway.', flush=True)
+                relay = True
+                sleep(1.25)
+        if relay:
+            rows, stamp = relay_project(config['api_base'], name, fetcher, clock, sleep)
         # Empty is valid for an arbitrary new project but a configured starter needs evidence.
         if not rows: raise ValueError('No source records for configured project: '+name)
         packages=normalized_packages(rows,repo_ids)
         if not packages:raise ValueError('No configured repository evidence for project: '+name)
         coverage.update(p['repo'] for p in packages)
         info=config.get('project_info',{}).get(name,{})
-        results[name]={'project':name,'label':str(info.get('label',name))[:150],'category':str(info.get('category','Other'))[:80],'checked_at':now,'packages':packages}
+        results[name]={'project':name,'label':str(info.get('label',name))[:150],'category':str(info.get('category','Other'))[:80],'checked_at':stamp,'packages':packages}
+        if relay:
+            results[name]['via'] = 'CoolCode Repology gateway'
     for repo in final_repos: repo['observed_in_capture']=repo['id'] in coverage
     missing=repo_ids-coverage
     if missing:raise ValueError('Configured repositories have no source evidence: '+', '.join(sorted(missing)))
