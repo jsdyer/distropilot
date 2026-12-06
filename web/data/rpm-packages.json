@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T10:35:43Z",
+  "checked_at": "2026-12-06T17:22:39Z",
   "names": [
     "bash",
     "bind",
@@ -631,7 +631,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-03T16:23:41Z",
+          "published": "2026-12-06T10:54:34Z",
           "packages": {
             "bash": [
               {
@@ -691,9 +691,9 @@
               {
                 "epoch": "0",
                 "version": "6.12.0",
-                "release": "264.22.1.el10_3",
+                "release": "264.24.1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-12-01T11:31:03Z"
+                "built": "2026-12-05T21:39:09Z"
               }
             ],
             "openssh-server": [
@@ -781,7 +781,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-04T13:01:43Z",
+          "published": "2026-12-06T10:54:24Z",
           "packages": {
             "bind": [
               {
