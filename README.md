@@ -5,8 +5,12 @@ Compare Linux package evidence and support windows, then keep a migration plan.
 **Use it:** https://coolcode.ca/distropilot/ · **Source:** https://github.com/jsdyer/distropilot
 
 <!-- coolcode:guide -->
-Try Debian netinst and GNOME live at the same connection speed. Switch to Ubuntu desktop and server or compare Arch with Debian. Pick a package to check the release repository and open the exact image in Open Seed for its publisher and verification links. For a server migration, compare the official AlmaLinux and Rocky Linux RPM indexes.
+Open Linux in Canada to compare a package in Arch and Debian, find the Maple Linux project or browse a Waterloo mirror. Try Debian netinst and GNOME live at the same connection speed. Switch to Ubuntu desktop and server or compare Arch with Debian. Pick a package to check the release repository and open the exact image in Open Seed for its publisher and verification links. For a server migration, compare the official AlmaLinux and Rocky Linux RPM indexes.
 <!-- /coolcode:guide -->
+
+## Canadian connections
+
+[Linux in Canada](https://coolcode.ca/distropilot/#canada) distinguishes the origin of Arch, a current project based in Canada, an Ottawa announcement and a university mirror. The selector reads the current in-browser capture and reuses the full comparison’s version rules. Its new tab starts from the published capture, so unsaved custom projects and notes stay local. To change the releases, update the IDs in `canadianComparison` and the matching explanation in `web/index.html`. The selector hides when either release is absent. No extra network request or collection job is required.
 
 ## Compare installers with Open Seed
 

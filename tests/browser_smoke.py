@@ -23,6 +23,16 @@ def main():
                 page=browser.new_page(viewport={'width':1360,'height':1000});errors=[];page.on('pageerror',lambda error:errors.append(str(error)))
                 page.route('**/api/distropilot/project?*',lambda route:route.fulfill(json={'fetched_at':'2026-11-25T01:00:00Z','data':[{'repo':'debian_13','version':'3.50','srcname':'extra-live-project <img src=x>'}]}))
                 page.goto(f'http://127.0.0.1:{server.server_port}/distropilot/');page.locator('#workspace').wait_for(state='visible')
+                page.locator('#canada summary').click()
+                page.locator('#canada-project').select_option('nginx')
+                assert 'Arch Linux' in page.locator('#canada-versions').inner_text()
+                assert 'project=nginx' in page.locator('#canada-compare').get_attribute('href')
+                with page.expect_popup() as target:
+                    page.locator('#canada-compare').click()
+                target.value.locator('#table-head').get_by_text('Arch Linux').wait_for()
+                assert 'nginx' in target.value.locator('#table-body tr').first.inner_text()
+                target.value.close()
+                page.locator('#canada summary').click()
                 assert page.locator('#table-body tr').count()==4
                 assert page.locator('#software-browser article').count()==12
                 page.locator('#software-search').fill('firefox');page.get_by_role('button',name='Add Firefox to wishlist',exact=True).click()

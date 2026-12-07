@@ -1,7 +1,7 @@
 {
   "id": "distropilot",
   "title": "Distro Pilot",
-  "description": "Compare Linux packages, release support and installer download sizes. Explore AlmaLinux and Rocky Linux RPMs or save a migration plan.",
+  "description": "Explore Canadian Linux roots, compare package versions and support windows, or plan a migration. Check installer sizes and AlmaLinux or Rocky Linux RPMs.",
   "category": "projects",
   "tags": [
     "linux",
@@ -13,7 +13,12 @@
     "Debian",
     "Ubuntu",
     "Arch Linux",
-    "installer size"
+    "installer size",
+    "Canada",
+    "Arch Linux",
+    "Maple Linux",
+    "Corel Linux",
+    "Waterloo mirrors"
   ],
   "icon": "server-cog",
   "url": "/distropilot/",

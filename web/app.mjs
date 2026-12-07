@@ -57,7 +57,29 @@ function renderProjects(){
   }));
   if(!visible.length)$('software-browser').append(node('p','No captured app matches. Clear the filters or add another project identifier below.','hint'));
 }
+function canadianComparison() {
+  const ids=['arch','debian_13'];
+  const panel=$('canada-packages'), select=$('canada-project');
+  const names=Object.keys(capture.projects).sort();
+  panel.hidden=!names.length || !ids.every(id=>capture.repositories.some(r=>r.id===id));
+  if(panel.hidden)return;
+  const current=select.value;
+  select.replaceChildren(...names.map(name=>new Option(capture.projects[name].label||name,name)));
+  select.value=names.includes(current)?current:names.includes('python')?'python':names[0];
+  select.onchange=()=>{
+    const project=capture.projects[select.value];
+    const lines=ids.map(id=>{
+      const versions=[...new Set(cell(project,id).map(row=>row.version))];
+      const label=capture.repositories.find(r=>r.id===id).label;
+      return node('span',label+' · '+(versions.join(', ')||'No captured version'));
+    });
+    $('canada-versions').replaceChildren(...lines,node('small','Saved package records checked '+dateLabel(project.checked_at)+'. Versions can differ by repository or build.'));
+    $('canada-compare').href='?'+new URLSearchParams({releases:ids.join(','),project:select.value})+'#comparison-heading';
+  };
+  select.onchange();
+}
 function render() {
+  canadianComparison();
   $('capture-date').textContent=dateLabel(capture.checked_at);
   $('capture-size').textContent=`${Object.keys(capture.projects).length} projects · ${capture.repositories.length} indexed releases · ${new Set(capture.repositories.map(r=>r.family)).size} distributions`;
   $('source-detail').textContent='Published capture '+dateLabel(capture.checked_at)+'. Automatically collected lifecycle dates use this capture; individually reviewed policies show their separate review date. Each project has its own source check date.';
@@ -119,6 +141,7 @@ try {
   render();
   $('workspace').hidden = false;
   status('Start with these releases and projects, or build your own comparison.');
+  if (location.hash === '#canada') $('canada').scrollIntoView();
   if (linked.length && location.hash === '#comparison-heading') $('comparison-heading').scrollIntoView();
 } catch (error) {
   status(error.message);
