@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T10:40:03Z",
+  "checked_at": "2026-12-09T23:37:28Z",
   "names": [
     "bash",
     "bind",
@@ -46,7 +46,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-09T09:45:43Z",
+          "published": "2026-12-09T21:02:13Z",
           "packages": {
             "bash": [
               {
@@ -115,9 +115,9 @@
               {
                 "epoch": "0",
                 "version": "5.14.0",
-                "release": "741.31.1.el9_9",
+                "release": "741.33.1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-12-08T23:40:03Z"
+                "built": "2026-12-09T13:10:39Z"
               }
             ],
             "openssh-server": [
@@ -214,7 +214,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-09T09:45:35Z",
+          "published": "2026-12-09T21:02:02Z",
           "packages": {
             "bind": [
               {
@@ -573,17 +573,17 @@
             "redis": [
               {
                 "epoch": "0",
+                "version": "7.2.17",
+                "release": "1.module_el9.9.0+382+97be920e",
+                "arch": "x86_64",
+                "built": "2026-12-09T20:39:16Z"
+              },
+              {
+                "epoch": "0",
                 "version": "6.2.24",
                 "release": "1.el9_8",
                 "arch": "x86_64",
                 "built": "2026-09-08T15:55:25Z"
-              },
-              {
-                "epoch": "0",
-                "version": "7.2.16",
-                "release": "1.module_el9.8.0+306+953cd8b9",
-                "arch": "x86_64",
-                "built": "2026-09-08T13:18:24Z"
               }
             ],
             "sqlite": [
@@ -631,7 +631,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-08T11:27:59Z",
+          "published": "2026-12-09T09:58:55Z",
           "packages": {
             "bash": [
               {
@@ -682,9 +682,9 @@
               {
                 "epoch": "0",
                 "version": "2.39",
-                "release": "147.el10_3.alma.1",
+                "release": "147.el10_3.2.alma.1",
                 "arch": "x86_64",
-                "built": "2026-11-11T15:48:58Z"
+                "built": "2026-12-09T03:07:21Z"
               }
             ],
             "kernel": [
@@ -781,7 +781,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-08T11:27:49Z",
+          "published": "2026-12-09T09:58:45Z",
           "packages": {
             "bind": [
               {
@@ -955,10 +955,10 @@
             "valkey": [
               {
                 "epoch": "0",
-                "version": "8.1.10",
-                "release": "2.el10_3",
+                "version": "8.1.12",
+                "release": "1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-11-11T09:18:21Z"
+                "built": "2026-12-08T15:37:55Z"
               }
             ],
             "vim-enhanced": [
@@ -988,7 +988,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-09T06:19:10Z",
+          "published": "2026-12-09T12:40:52Z",
           "packages": {
             "bash": [
               {
@@ -1039,9 +1039,9 @@
               {
                 "epoch": "0",
                 "version": "2.34",
-                "release": "290.el9_9",
+                "release": "290.el9_9.2",
                 "arch": "x86_64",
-                "built": "2026-11-11T14:29:15Z"
+                "built": "2026-12-09T04:45:03Z"
               }
             ],
             "kernel": [
@@ -1138,7 +1138,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-09T06:19:46Z",
+          "published": "2026-12-09T12:41:23Z",
           "packages": {
             "bind": [
               {
@@ -1564,7 +1564,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-08T13:22:15Z",
+          "published": "2026-12-09T14:26:43Z",
           "packages": {
             "bash": [
               {
@@ -1615,9 +1615,9 @@
               {
                 "epoch": "0",
                 "version": "2.39",
-                "release": "147.el10_3",
+                "release": "147.el10_3.2",
                 "arch": "x86_64",
-                "built": "2026-11-11T17:30:29Z"
+                "built": "2026-12-09T04:49:23Z"
               }
             ],
             "kernel": [
@@ -1714,7 +1714,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-08T13:26:04Z",
+          "published": "2026-12-09T14:26:02Z",
           "packages": {
             "bind": [
               {
@@ -1895,10 +1895,10 @@
             "valkey": [
               {
                 "epoch": "0",
-                "version": "8.1.10",
-                "release": "2.el10_3",
+                "version": "8.1.12",
+                "release": "1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-11-11T11:57:53Z"
+                "built": "2026-12-08T22:48:32Z"
               }
             ],
             "vim-enhanced": [
