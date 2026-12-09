@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T20:43:28Z",
+  "checked_at": "2026-12-09T10:40:03Z",
   "names": [
     "bash",
     "bind",
@@ -46,7 +46,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-08T11:24:06Z",
+          "published": "2026-12-09T09:45:43Z",
           "packages": {
             "bash": [
               {
@@ -106,18 +106,18 @@
               {
                 "epoch": "0",
                 "version": "2.34",
-                "release": "290.el9_9",
+                "release": "290.el9_9.2",
                 "arch": "x86_64",
-                "built": "2026-11-12T02:30:45Z"
+                "built": "2026-12-09T03:11:15Z"
               }
             ],
             "kernel": [
               {
                 "epoch": "0",
                 "version": "5.14.0",
-                "release": "741.29.1.el9_9",
+                "release": "741.31.1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-12-01T11:29:48Z"
+                "built": "2026-12-08T23:40:03Z"
               }
             ],
             "openssh-server": [
@@ -214,7 +214,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-08T11:23:57Z",
+          "published": "2026-12-09T09:45:35Z",
           "packages": {
             "bind": [
               {
@@ -598,10 +598,10 @@
             "valkey": [
               {
                 "epoch": "0",
-                "version": "8.1.10",
+                "version": "8.1.12",
                 "release": "1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-09-15T12:23:22Z"
+                "built": "2026-12-08T20:39:59Z"
               }
             ],
             "vim-enhanced": [
@@ -988,7 +988,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-08T13:51:56Z",
+          "published": "2026-12-09T06:19:10Z",
           "packages": {
             "bash": [
               {
@@ -1048,9 +1048,9 @@
               {
                 "epoch": "0",
                 "version": "5.14.0",
-                "release": "741.29.1.el9_9",
+                "release": "741.32.1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-12-01T17:47:02Z"
+                "built": "2026-12-08T15:50:41Z"
               }
             ],
             "openssh-server": [
@@ -1138,7 +1138,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-08T13:52:12Z",
+          "published": "2026-12-09T06:19:46Z",
           "packages": {
             "bind": [
               {
@@ -1531,10 +1531,10 @@
             "valkey": [
               {
                 "epoch": "0",
-                "version": "8.1.10",
+                "version": "8.1.12",
                 "release": "1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-09-15T11:32:00Z"
+                "built": "2026-12-08T22:36:00Z"
               }
             ],
             "vim-enhanced": [
