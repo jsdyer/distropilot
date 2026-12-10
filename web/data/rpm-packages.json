@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T10:38:06Z",
+  "checked_at": "2026-12-10T10:42:21Z",
   "names": [
     "bash",
     "bind",
@@ -631,7 +631,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-09T09:58:55Z",
+          "published": "2026-12-10T09:41:43Z",
           "packages": {
             "bash": [
               {
@@ -781,7 +781,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-09T09:58:45Z",
+          "published": "2026-12-10T09:41:33Z",
           "packages": {
             "bind": [
               {

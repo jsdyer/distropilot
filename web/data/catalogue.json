@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T10:38:06Z",
+  "checked_at": "2026-12-10T10:42:21Z",
   "projects": {
     "firefox": {
       "project": "firefox",
       "label": "Firefox",
       "category": "Desktop & office",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -5173,7 +5173,7 @@
       "project": "chromium",
       "label": "Chromium",
       "category": "Desktop & office",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -6358,7 +6358,7 @@
       "project": "thunderbird",
       "label": "Thunderbird",
       "category": "Desktop & office",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -8837,7 +8837,7 @@
       "project": "libreoffice",
       "label": "LibreOffice",
       "category": "Desktop & office",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -16347,7 +16347,7 @@
       "project": "calibre",
       "label": "Calibre",
       "category": "Desktop & office",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -16482,7 +16482,7 @@
       "project": "keepassxc",
       "label": "KeePassXC",
       "category": "Desktop & office",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -16789,7 +16789,7 @@
       "project": "cinnamon",
       "label": "Cinnamon",
       "category": "Desktop & office",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -16933,7 +16933,7 @@
       "project": "remmina",
       "label": "Remmina",
       "category": "Desktop & office",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -17210,7 +17210,7 @@
       "project": "vlc",
       "label": "VLC",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -18298,7 +18298,7 @@
       "project": "mpv",
       "label": "mpv",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -18677,7 +18677,7 @@
       "project": "ffmpeg",
       "label": "FFmpeg",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -20203,7 +20203,7 @@
       "project": "gimp",
       "label": "GIMP",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -20901,7 +20901,7 @@
       "project": "inkscape",
       "label": "Inkscape",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -21423,7 +21423,7 @@
       "project": "krita",
       "label": "Krita",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -21673,7 +21673,7 @@
       "project": "blender",
       "label": "Blender",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -21989,7 +21989,7 @@
       "project": "audacity",
       "label": "Audacity",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -22206,7 +22206,7 @@
       "project": "obs-studio",
       "label": "OBS Studio",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -22387,7 +22387,7 @@
       "project": "handbrake",
       "label": "HandBrake",
       "category": "Media & design",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -22568,7 +22568,7 @@
       "project": "restic",
       "label": "restic",
       "category": "Backup & files",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -22864,7 +22864,7 @@
       "project": "borgbackup",
       "label": "BorgBackup",
       "category": "Backup & files",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -23236,7 +23236,7 @@
       "project": "rclone",
       "label": "rclone",
       "category": "Backup & files",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -23558,7 +23558,7 @@
       "project": "rsync",
       "label": "rsync",
       "category": "Backup & files",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -24084,7 +24084,7 @@
       "project": "syncthing",
       "label": "Syncthing",
       "category": "Backup & files",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -24425,7 +24425,7 @@
       "project": "duplicity",
       "label": "Duplicity",
       "category": "Backup & files",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "debian_13",
@@ -24660,7 +24660,7 @@
       "project": "filezilla",
       "label": "FileZilla",
       "category": "Backup & files",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -24867,7 +24867,7 @@
       "project": "ncdu",
       "label": "ncdu",
       "category": "Backup & files",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -25093,7 +25093,7 @@
       "project": "openssh",
       "label": "OpenSSH",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:38:06Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -26173,7 +26173,7 @@
       "project": "openvpn",
       "label": "OpenVPN",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:39:57.876Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -26531,14 +26531,13 @@
           "version": "2.7.0",
           "origversion": "2.7.0-1ubuntu1"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "wireguard-tools": {
       "project": "wireguard-tools",
       "label": "WireGuard tools",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:40:00.596Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_9",
@@ -26801,14 +26800,13 @@
           "origversion": "1.0.20260223_1",
           "summary": "Fast, modern, secure VPN tunnel - userland tools"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "nmap": {
       "project": "nmap",
       "label": "Nmap",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:40:03.557Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -27189,14 +27187,13 @@
           "origversion": "7.99_1",
           "summary": "Utility for network discovery and security auditing - GUI Frontend"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "wireshark": {
       "project": "wireshark",
       "label": "Wireshark",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:40:06.200Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_24",
@@ -27701,14 +27698,13 @@
           "version": "4.6.6",
           "origversion": "4.6.6-2build1"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "bind": {
       "project": "bind",
       "label": "BIND",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:40:09.384Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -28721,14 +28717,13 @@
           "version": "9.20.24",
           "origversion": "1:9.20.24-1ubuntu3.1"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "unbound": {
       "project": "unbound",
       "label": "Unbound",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:40:12.429Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_9",
@@ -29383,14 +29378,13 @@
           "version": "1.25.1",
           "origversion": "1.25.1-1ubuntu3"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "dnsmasq": {
       "project": "dnsmasq",
       "label": "dnsmasq",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:40:14.264Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "arch",
@@ -29920,14 +29914,13 @@
           "version": "2.92",
           "origversion": "2.92-1"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "curl": {
       "project": "curl",
       "label": "curl",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:40:17.049Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_23",
@@ -30776,14 +30769,13 @@
           "version": "8.20.0",
           "origversion": "8.20.0-2ubuntu11"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "wget": {
       "project": "wget",
       "label": "Wget",
       "category": "Network & security",
-      "checked_at": "2026-12-10T10:40:19.165Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -31325,14 +31317,13 @@
           "origversion": "1.25.0_1",
           "summary": "GNU wget download utility"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "git": {
       "project": "git",
       "label": "Git",
       "category": "Development",
-      "checked_at": "2026-12-10T10:40:21.163Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -32420,14 +32411,13 @@
           "version": "2.43.0",
           "origversion": "1:2.43.0-1ubuntu7"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "python": {
       "project": "python",
       "label": "Python",
       "category": "Development",
-      "checked_at": "2026-12-10T10:40:23.273Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_9",
@@ -36866,14 +36856,13 @@
           "origversion": "2.7.18.13_1",
           "summary": "- IDE for Python2 using Tkinter"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "nodejs": {
       "project": "nodejs",
       "label": "Node.js",
       "category": "Development",
-      "checked_at": "2026-12-10T10:40:25.377Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -38556,14 +38545,13 @@
           "version": "24.19.0+~cs24.13.3",
           "origversion": "24.19.0+dfsg+~cs24.13.3-1ubuntu1"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "go": {
       "project": "go",
       "label": "Go",
       "category": "Development",
-      "checked_at": "2026-12-10T10:40:28.242Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -40276,14 +40264,13 @@
           "origversion": "1.20.7_1",
           "summary": "Go Programming Language"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "rust": {
       "project": "rust",
       "label": "Rust",
       "category": "Development",
-      "checked_at": "2026-12-10T10:40:31.355Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -42286,14 +42273,13 @@
           "version": "1.81.0+dfsg0ubuntu1",
           "origversion": "1.81.0+dfsg0ubuntu1-0ubuntu0.24.04.1"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "gcc": {
       "project": "gcc",
       "label": "GCC",
       "category": "Development",
-      "checked_at": "2026-12-10T10:40:34.094Z",
+      "checked_at": "2026-12-10T10:42:21Z",
       "packages": [
         {
           "repo": "debian_12",
@@ -48984,8 +48970,7 @@
           "origversion": "14.2.1+20250405_4",
           "summary": "GNU Compiler Collection - Vtable Verification Runtime Library - development files"
         }
-      ],
-      "via": "CoolCode Repology gateway"
+      ]
     },
     "cmake": {
       "project": "cmake",
