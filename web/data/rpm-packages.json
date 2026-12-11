@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T10:42:21Z",
+  "checked_at": "2026-12-11T01:49:10Z",
   "names": [
     "bash",
     "bind",
@@ -46,7 +46,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-10T09:37:50Z",
+          "published": "2026-12-10T12:39:20Z",
           "packages": {
             "bash": [
               {
@@ -132,10 +132,10 @@
             "openssl": [
               {
                 "epoch": "1",
-                "version": "3.5.9",
+                "version": "3.5.10",
                 "release": "1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-11-12T06:46:53Z"
+                "built": "2026-12-10T11:04:49Z"
               }
             ],
             "podman": [
@@ -214,7 +214,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-10T09:37:39Z",
+          "published": "2026-12-10T12:39:10Z",
           "packages": {
             "bind": [
               {
@@ -988,7 +988,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-10T05:43:04Z",
+          "published": "2026-12-10T13:25:48Z",
           "packages": {
             "bash": [
               {
@@ -1048,9 +1048,9 @@
               {
                 "epoch": "0",
                 "version": "5.14.0",
-                "release": "741.32.1.el9_9",
+                "release": "741.33.1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-12-08T15:50:41Z"
+                "built": "2026-12-10T01:35:26Z"
               }
             ],
             "openssh-server": [
@@ -1065,10 +1065,10 @@
             "openssl": [
               {
                 "epoch": "1",
-                "version": "3.5.9",
+                "version": "3.5.10",
                 "release": "1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-11-11T15:47:33Z"
+                "built": "2026-12-10T06:05:20Z"
               }
             ],
             "python3": [
@@ -1138,7 +1138,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-10T05:42:57Z",
+          "published": "2026-12-10T13:25:26Z",
           "packages": {
             "bind": [
               {
@@ -1714,7 +1714,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-10T00:53:51Z",
+          "published": "2026-12-10T15:20:23Z",
           "packages": {
             "bind": [
               {
