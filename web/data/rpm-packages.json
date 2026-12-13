@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T10:34:00Z",
+  "checked_at": "2026-12-13T00:24:40Z",
   "names": [
     "bash",
     "bind",
@@ -631,7 +631,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-11T06:51:47Z",
+          "published": "2026-12-12T10:17:34Z",
           "packages": {
             "bash": [
               {
@@ -691,9 +691,9 @@
               {
                 "epoch": "0",
                 "version": "6.12.0",
-                "release": "264.24.1.el10_3",
+                "release": "264.25.1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-12-05T21:39:09Z"
+                "built": "2026-12-11T18:46:15Z"
               }
             ],
             "openssh-server": [
@@ -781,7 +781,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-11T06:51:42Z",
+          "published": "2026-12-12T10:17:25Z",
           "packages": {
             "bind": [
               {
@@ -988,7 +988,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-10T13:25:48Z",
+          "published": "2026-12-12T13:22:21Z",
           "packages": {
             "bash": [
               {
@@ -1048,9 +1048,9 @@
               {
                 "epoch": "0",
                 "version": "5.14.0",
-                "release": "741.33.1.el9_9",
+                "release": "741.34.1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-12-10T01:35:26Z"
+                "built": "2026-12-11T21:14:27Z"
               }
             ],
             "openssh-server": [
@@ -1138,7 +1138,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-11T11:05:02Z",
+          "published": "2026-12-12T13:23:26Z",
           "packages": {
             "bind": [
               {
@@ -1564,7 +1564,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-11T05:29:57Z",
+          "published": "2026-12-12T13:39:10Z",
           "packages": {
             "bash": [
               {
@@ -1624,9 +1624,9 @@
               {
                 "epoch": "0",
                 "version": "6.12.0",
-                "release": "264.24.1.el10_3",
+                "release": "264.25.1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-12-06T02:51:20Z"
+                "built": "2026-12-11T21:15:27Z"
               }
             ],
             "openssh-server": [
@@ -1714,7 +1714,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-11T19:27:09Z",
+          "published": "2026-12-12T13:38:29Z",
           "packages": {
             "bind": [
               {
