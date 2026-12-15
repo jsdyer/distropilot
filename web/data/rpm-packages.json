@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T05:28:49Z",
+  "checked_at": "2026-12-15T16:40:39Z",
   "names": [
     "bash",
     "bind",
@@ -1564,7 +1564,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-12T13:39:10Z",
+          "published": "2026-12-15T08:56:38Z",
           "packages": {
             "bash": [
               {
@@ -1714,7 +1714,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-13T07:43:05Z",
+          "published": "2026-12-15T08:55:56Z",
           "packages": {
             "bind": [
               {
@@ -1862,9 +1862,9 @@
               {
                 "epoch": "7",
                 "version": "6.1.4",
-                "release": "1.el10_3",
+                "release": "4.el10_3",
                 "arch": "x86_64",
-                "built": "2026-11-20T12:10:32Z"
+                "built": "2026-12-14T16:59:25Z"
               }
             ],
             "postgresql-server": [
