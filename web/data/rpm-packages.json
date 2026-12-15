@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T10:41:44Z",
+  "checked_at": "2026-12-15T05:28:49Z",
   "names": [
     "bash",
     "bind",
@@ -46,7 +46,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-12T08:00:26Z",
+          "published": "2026-12-14T12:16:48Z",
           "packages": {
             "bash": [
               {
@@ -115,9 +115,9 @@
               {
                 "epoch": "0",
                 "version": "5.14.0",
-                "release": "741.34.1.el9_9",
+                "release": "741.35.1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-12-11T16:31:42Z"
+                "built": "2026-12-12T09:56:33Z"
               }
             ],
             "openssh-server": [
@@ -142,9 +142,9 @@
               {
                 "epoch": "6",
                 "version": "5.8.5",
-                "release": "5.el9_9",
+                "release": "6.el9_9",
                 "arch": "x86_64",
-                "built": "2026-11-23T23:21:40Z"
+                "built": "2026-12-14T09:11:38Z"
               }
             ],
             "python3": [
@@ -214,7 +214,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-12T08:00:16Z",
+          "published": "2026-12-14T12:16:39Z",
           "packages": {
             "bind": [
               {
@@ -514,9 +514,9 @@
               {
                 "epoch": "6",
                 "version": "5.8.5",
-                "release": "5.el9_9",
+                "release": "6.el9_9",
                 "arch": "x86_64",
-                "built": "2026-11-23T23:21:40Z"
+                "built": "2026-12-14T09:11:38Z"
               }
             ],
             "postgresql-server": [
@@ -631,7 +631,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-12T10:17:34Z",
+          "published": "2026-12-14T12:20:28Z",
           "packages": {
             "bash": [
               {
@@ -781,7 +781,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-12T10:17:25Z",
+          "published": "2026-12-14T15:14:22Z",
           "packages": {
             "bind": [
               {
@@ -922,9 +922,9 @@
               {
                 "epoch": "7",
                 "version": "6.1.4",
-                "release": "1.el10_3.alma.1",
+                "release": "4.el10_3.alma.1",
                 "arch": "x86_64",
-                "built": "2026-11-19T23:49:43Z"
+                "built": "2026-12-14T09:03:32Z"
               }
             ],
             "postgresql-server": [
@@ -988,7 +988,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-12T13:22:21Z",
+          "published": "2026-12-15T00:06:43Z",
           "packages": {
             "bash": [
               {
@@ -1048,9 +1048,9 @@
               {
                 "epoch": "0",
                 "version": "5.14.0",
-                "release": "741.34.1.el9_9",
+                "release": "741.35.1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-12-11T21:14:27Z"
+                "built": "2026-12-13T00:57:15Z"
               }
             ],
             "openssh-server": [
@@ -1138,7 +1138,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-12T13:23:26Z",
+          "published": "2026-12-15T00:05:29Z",
           "packages": {
             "bind": [
               {
@@ -1447,9 +1447,9 @@
               {
                 "epoch": "6",
                 "version": "5.8.5",
-                "release": "5.el9_9",
+                "release": "6.el9_9",
                 "arch": "x86_64",
-                "built": "2026-11-23T15:27:31Z"
+                "built": "2026-12-14T16:17:25Z"
               }
             ],
             "postgresql-server": [
