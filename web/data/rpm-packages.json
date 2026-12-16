@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T03:51:41Z",
+  "checked_at": "2026-12-16T10:36:46Z",
   "names": [
     "bash",
     "bind",
@@ -46,7 +46,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-15T18:18:35Z",
+          "published": "2026-12-16T08:19:08Z",
           "packages": {
             "bash": [
               {
@@ -106,9 +106,9 @@
               {
                 "epoch": "0",
                 "version": "2.34",
-                "release": "290.el9_9.2",
+                "release": "290.el9_9.3",
                 "arch": "x86_64",
-                "built": "2026-12-09T03:11:15Z"
+                "built": "2026-12-16T02:28:19Z"
               }
             ],
             "kernel": [
@@ -214,7 +214,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-15T18:18:25Z",
+          "published": "2026-12-16T08:18:56Z",
           "packages": {
             "bind": [
               {
@@ -631,7 +631,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-15T18:22:37Z",
+          "published": "2026-12-16T08:22:59Z",
           "packages": {
             "bash": [
               {
@@ -691,9 +691,9 @@
               {
                 "epoch": "0",
                 "version": "6.12.0",
-                "release": "264.25.1.el10_3",
+                "release": "264.27.1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-12-11T18:46:15Z"
+                "built": "2026-12-15T22:44:04Z"
               }
             ],
             "openssh-server": [
@@ -781,7 +781,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-15T18:22:37Z",
+          "published": "2026-12-16T08:22:49Z",
           "packages": {
             "bind": [
               {
