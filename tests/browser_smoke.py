@@ -35,7 +35,9 @@ def main():
                 page.locator('#canada summary').click()
                 assert page.locator('#table-body tr').count()==4
                 assert page.locator('#software-browser article').count()==12
-                page.locator('#software-search').fill('firefox');page.get_by_role('button',name='Add Firefox to wishlist',exact=True).click()
+                page.locator('#software-search').fill('firefox')
+                assert page.locator('#software-results').inner_text().startswith('1 match from')
+                page.get_by_role('button',name='Add Firefox to wishlist',exact=True).click()
                 assert page.get_by_role('button',name='Remove firefox',exact=True).is_visible()
                 page.locator('#software-search').fill('');page.locator('#software-category').select_option('Backup & files')
                 assert 'restic' in page.locator('#software-browser').inner_text();assert 'Firefox' not in page.locator('#software-browser').inner_text()

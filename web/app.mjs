@@ -47,7 +47,7 @@ function renderReleases(){
 function renderProjects(){
   const projects=browseProjects(capture,$('software-search').value,$('software-category').value),pageSize=12,pages=Math.max(1,Math.ceil(projects.length/pageSize));
   projectPage=Math.min(projectPage,pages-1);const first=projectPage*pageSize,visible=projects.slice(first,first+pageSize);
-  $('software-results').textContent=`${projects.length} matches from ${Object.keys(capture.projects).length} captured projects${projects.length?` · showing ${first+1}–${first+visible.length}`:''}`;
+  $('software-results').textContent=`${projects.length} ${projects.length===1?'match':'matches'} from ${Object.keys(capture.projects).length} captured projects${projects.length?` · showing ${first+1}–${first+visible.length}`:''}`;
   $('previous-projects').disabled=projectPage===0;$('next-projects').disabled=projectPage>=pages-1;
   $('software-browser').replaceChildren(...visible.map(p=>{
     const card=node('article',undefined,'software-card'),heading=node('div'),add=node('button',wishlist.includes(p.project)?'Added':'Add','secondary');

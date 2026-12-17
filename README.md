@@ -99,3 +99,5 @@ CHROMIUM_PATH=/usr/bin/google-chrome python3 tests/browser_smoke.py
 ```
 
 The browser test exercises searchable categories/releases, rolling policies, Mint coverage gaps, an extra project outside the starter list, source text safety, local save/restore, export, rate-limit failure preservation and mobile overflow at the project subpath. CI uses Ubuntu 24.04's installed Google Chrome. The offline builder adds a deterministic content revision to local CSS, JavaScript imports and the catalogue JSON fetch. A changed source capture therefore receives a matching new asset URL instead of mixing fresh HTML with an older cached script or catalogue. Identical inputs produce identical revisions. Build output in `dist/` is ignored by git. Lifecycle integration requirements are documented in `AGENTS.md` and the hub's `docs/tool-lifecycle.md`.
+
+Search for **Firefox** in the software browser. The result count refers to matching software projects in the saved capture. Check the repository cells for package availability on a particular release.
