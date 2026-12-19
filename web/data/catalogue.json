@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T10:36:29Z",
+  "checked_at": "2026-12-19T14:27:11Z",
   "projects": {
     "firefox": {
       "project": "firefox",
       "label": "Firefox",
       "category": "Desktop & office",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -5209,7 +5209,7 @@
       "project": "chromium",
       "label": "Chromium",
       "category": "Desktop & office",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -6394,7 +6394,7 @@
       "project": "thunderbird",
       "label": "Thunderbird",
       "category": "Desktop & office",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -8918,7 +8918,7 @@
       "project": "libreoffice",
       "label": "LibreOffice",
       "category": "Desktop & office",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -16428,7 +16428,7 @@
       "project": "calibre",
       "label": "Calibre",
       "category": "Desktop & office",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -16563,7 +16563,7 @@
       "project": "keepassxc",
       "label": "KeePassXC",
       "category": "Desktop & office",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -16870,7 +16870,7 @@
       "project": "cinnamon",
       "label": "Cinnamon",
       "category": "Desktop & office",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -17014,7 +17014,7 @@
       "project": "remmina",
       "label": "Remmina",
       "category": "Desktop & office",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -17291,7 +17291,7 @@
       "project": "vlc",
       "label": "VLC",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -17312,6 +17312,15 @@
           "summary": "Support for running VLC as a daemon"
         },
         {
+          "repo": "alpine_3_23",
+          "subrepo": "community",
+          "srcname": "vlc",
+          "visiblename": "vlc-qt",
+          "version": "3.0.21",
+          "origversion": "3.0.21-r16",
+          "summary": "Qt frontend for VLC"
+        },
+        {
           "repo": "alpine_3_22",
           "subrepo": "community",
           "srcname": "vlc",
@@ -17384,15 +17393,6 @@
           "summary": "Multi-platform MPEG, VCD/DVD, and DivX player (documentation)"
         },
         {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-shout",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - shoutcast plugin"
-        },
-        {
           "repo": "alpine_3_23",
           "subrepo": "community",
           "srcname": "vlc",
@@ -17409,15 +17409,6 @@
           "version": "3.0.21",
           "origversion": "3.0.21-r16",
           "summary": "Multi-platform MPEG, VCD/DVD, and DivX player (nftables ruleset)"
-        },
-        {
-          "repo": "alpine_3_23",
-          "subrepo": "community",
-          "srcname": "vlc",
-          "visiblename": "vlc-qt",
-          "version": "3.0.21",
-          "origversion": "3.0.21-r16",
-          "summary": "Qt frontend for VLC"
         },
         {
           "repo": "alpine_3_24",
@@ -17486,82 +17477,37 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-nfs",
+          "visiblename": "vlc-plugin-sdl",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - NFS plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - SDL plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-gstreamer",
+          "visiblename": "vlc-cli",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - GStreamer plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - command line interface"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-cddb",
+          "visiblename": "vlc-plugin-matroska",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - CDDB plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - Matroska plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-dvd",
+          "visiblename": "vlc-plugin-smb",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - DVD plugins"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-lirc",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Infrared remote control plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-samplerate",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - samplerate plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-firewire",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - FireWire plugins"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugins-all",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - all plugins"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-udev",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - udev plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - SMB plugin"
         },
         {
           "repo": "arch",
@@ -17576,19 +17522,55 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugins-base",
+          "visiblename": "vlc-plugin-mdns",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - base plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - mDNS plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-svg",
+          "visiblename": "vlc-plugin-jpeg",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - SVG plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - JPEG plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugins-video-output",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - video output plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-samplerate",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - samplerate plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-dvb",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - DVB plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-ogg",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - OGG plugins"
         },
         {
           "repo": "arch",
@@ -17603,28 +17585,109 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-lua",
+          "visiblename": "vlc-plugins-visualization",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Lua scripting plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - visualization plugins"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-opus",
+          "visiblename": "vlc-plugin-qsv",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Opus plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - Intel QuickSync Video plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-ass",
+          "visiblename": "vlc-plugins-base",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - SSA/ASS subtitle plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - base plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-shout",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - shoutcast plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-x264",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - H264/AVC encoding"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-png",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - PNG plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-caca",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - Color ASCII art video output plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-ffmpeg",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - FFMPEG plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-alsa",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - ALSA plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-svg",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - SVG plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "libvlc",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - library"
         },
         {
           "repo": "arch",
@@ -17639,10 +17702,46 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-cli",
+          "visiblename": "vlc-plugin-ass",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - command line interface"
+          "summary": "Free and open source cross-platform multimedia player and framework - SSA/ASS subtitle plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-lua",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - Lua scripting plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-firewire",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - FireWire plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-dca",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - DTS Coherent Acoustics plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-pulse",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - PulseAudio plugins"
         },
         {
           "repo": "arch",
@@ -17666,51 +17765,6 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-dca",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - DTS Coherent Acoustics plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-twolame",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - TwoLAME plugins"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-upnp",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - UPnP plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-gui-qt",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Qt GUI"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-qsv",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Intel QuickSync Video plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
           "visiblename": "vlc-plugin-archive",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
@@ -17720,154 +17774,19 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-png",
+          "visiblename": "vlc-plugin-zvbi",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - PNG plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - VBI plugins"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-modplug",
+          "visiblename": "vlc-plugin-dvd",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - MOD plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-live555",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - live555 RTP/RSTP client plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-kate",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - kate plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-soxr",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - SoX Resampler plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-ffmpeg",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - FFMPEG plugins"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-inflate",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - inflate plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-matroska",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Matroska plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-pulse",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - PulseAudio plugins"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-smb",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - SMB plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-notify",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - notification plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-flac",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - FLAC plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugins-extra",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - extra plugins"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-libsecret",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - libsecret/gnome-keyring/kwallet plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-sdl",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - SDL plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-jack",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - JACK plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-ogg",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - OGG plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - DVD plugins"
         },
         {
           "repo": "arch",
@@ -17882,172 +17801,73 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugins-visualization",
+          "visiblename": "vlc-plugin-x265",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - visualization plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - H265/HEVC encoding"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-dvb",
+          "visiblename": "vlc-plugins-extra",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - DVB plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - extra plugins"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-dbus-screensaver",
+          "visiblename": "vlc-plugin-twolame",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - dbus screensaver plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - TwoLAME plugins"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-aribb24",
+          "visiblename": "vlc-plugin-dbus",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - ARIB STD-B24 plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - Dbus plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-x264",
+          "visiblename": "vlc-gui-qt",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - H264/AVC encoding"
+          "summary": "Free and open source cross-platform multimedia player and framework - Qt GUI"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-dav1d",
+          "visiblename": "vlc-plugin-inflate",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - dav1d AV1 plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - inflate plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-caca",
+          "visiblename": "vlc-plugin-notify",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Color ASCII art video output plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - notification plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-a52dec",
+          "visiblename": "vlc-plugin-nfs",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - ATSC A/52 (AC-3) plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "libvlc",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - library"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-journal",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Systemd journal plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-freetype",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - subtitle and on screen display text rendering support"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-gui-skins2",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Skins2 GUI"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-mpg123",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - MPG1/2/3 plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-srt",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - SRT subtitle file support"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-jpeg",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - JPEG plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-tag",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - tag plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-mdns",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - mDNS plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-avahi",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - mDNS/DNS-SD plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-sftp",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - SFTP plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - NFS plugin"
         },
         {
           "repo": "arch",
@@ -18062,10 +17882,91 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-theora",
+          "visiblename": "vlc-plugin-live555",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Theora plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - live555 RTP/RSTP client plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-modplug",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - MOD plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-sftp",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - SFTP plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-mpg123",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - MPG1/2/3 plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-cddb",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - CDDB plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-avahi",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - mDNS/DNS-SD plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-mad",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - MPEG Audio Decoder plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-a52dec",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - ATSC A/52 (AC-3) plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-opus",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - Opus plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-udev",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - udev plugin"
         },
         {
           "repo": "arch",
@@ -18080,10 +17981,154 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-dbus",
+          "visiblename": "vlc-plugin-libsecret",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Dbus plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - libsecret/gnome-keyring/kwallet plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-aribb24",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - ARIB STD-B24 plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-musepack",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - MusePack plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugins-all",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - all plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-dav1d",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - dav1d AV1 plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-lirc",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - Infrared remote control plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-journal",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - Systemd journal plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-aom",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - AOM AV1 plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-jack",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - JACK plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-srt",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - SRT subtitle file support"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-bluray",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - Blu-ray plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-freetype",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - subtitle and on screen display text rendering support"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-flac",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - FLAC plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-speex",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - Speex plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-tag",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - tag plugin"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-theora",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - Theora plugins"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vlc",
+          "visiblename": "vlc-plugin-soxr",
+          "version": "3.0.24",
+          "origversion": "3.0.24-7",
+          "summary": "Free and open source cross-platform multimedia player and framework - SoX Resampler plugin"
         },
         {
           "repo": "arch",
@@ -18107,55 +18152,19 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-aribb25",
+          "visiblename": "vlc-plugin-kate",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - ARIB STD-B25 plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - kate plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-aom",
+          "visiblename": "vlc-plugin-gstreamer",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - AOM AV1 plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-x265",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - H265/HEVC encoding"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-zvbi",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - VBI plugins"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-bluray",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Blu-ray plugin"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-gnutls",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - GnuTLS plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - GStreamer plugin"
         },
         {
           "repo": "arch",
@@ -18170,55 +18179,46 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-musepack",
+          "visiblename": "vlc-plugin-gnutls",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - MusePack plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - GnuTLS plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugins-video-output",
+          "visiblename": "vlc-plugin-upnp",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - video output plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - UPnP plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-mad",
+          "visiblename": "vlc-plugin-aribb25",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - MPEG Audio Decoder plugin"
+          "summary": "Free and open source cross-platform multimedia player and framework - ARIB STD-B25 plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc-plugin-speex",
+          "visiblename": "vlc-plugin-dbus-screensaver",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - Speex plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - dbus screensaver plugin"
         },
         {
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vlc",
-          "visiblename": "vlc",
+          "visiblename": "vlc-gui-skins2",
           "version": "3.0.24",
           "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vlc",
-          "visiblename": "vlc-plugin-alsa",
-          "version": "3.0.24",
-          "origversion": "3.0.24-7",
-          "summary": "Free and open source cross-platform multimedia player and framework - ALSA plugins"
+          "summary": "Free and open source cross-platform multimedia player and framework - Skins2 GUI"
         },
         {
           "repo": "debian_12",
@@ -18289,20 +18289,20 @@
         },
         {
           "repo": "opensuse_leap_15_6",
-          "subrepo": "updates/backports",
-          "srcname": "vlc",
-          "visiblename": "vlc",
-          "version": "3.0.21",
-          "origversion": "3.0.21-bp156.2.3.1",
-          "summary": "Graphical media player"
-        },
-        {
-          "repo": "opensuse_leap_15_6",
           "subrepo": "main/oss",
           "srcname": "vlc",
           "visiblename": "vlc",
           "version": "3.0.20",
           "origversion": "3.0.20-bp156.1.11",
+          "summary": "Graphical media player"
+        },
+        {
+          "repo": "opensuse_leap_15_6",
+          "subrepo": "updates/backports",
+          "srcname": "vlc",
+          "visiblename": "vlc",
+          "version": "3.0.21",
+          "origversion": "3.0.21-bp156.2.3.1",
           "summary": "Graphical media player"
         },
         {
@@ -18313,15 +18313,6 @@
           "version": "3.0.24",
           "origversion": "3.0.24-6.4",
           "summary": "Graphical media player"
-        },
-        {
-          "repo": "void_x86_64",
-          "subrepo": "x86_64",
-          "srcname": "vlc",
-          "visiblename": "vlc",
-          "version": "3.0.24",
-          "origversion": "3.0.24_3",
-          "summary": "Cross-platform multimedia player"
         },
         {
           "repo": "ubuntu_24_04",
@@ -18360,6 +18351,15 @@
           "repo": "void_x86_64",
           "subrepo": "x86_64",
           "srcname": "vlc",
+          "visiblename": "vlc",
+          "version": "3.0.24",
+          "origversion": "3.0.24_3",
+          "summary": "Cross-platform multimedia player"
+        },
+        {
+          "repo": "void_x86_64",
+          "subrepo": "x86_64",
+          "srcname": "vlc",
           "visiblename": "vlc-devel",
           "version": "3.0.24",
           "origversion": "3.0.24_3",
@@ -18379,7 +18379,7 @@
       "project": "mpv",
       "label": "mpv",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -18758,7 +18758,7 @@
       "project": "ffmpeg",
       "label": "FFmpeg",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_23",
@@ -20284,7 +20284,7 @@
       "project": "gimp",
       "label": "GIMP",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -20982,7 +20982,7 @@
       "project": "inkscape",
       "label": "Inkscape",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -21504,7 +21504,7 @@
       "project": "krita",
       "label": "Krita",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -21746,7 +21746,7 @@
       "project": "blender",
       "label": "Blender",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -22070,7 +22070,7 @@
       "project": "audacity",
       "label": "Audacity",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -22287,7 +22287,7 @@
       "project": "obs-studio",
       "label": "OBS Studio",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -22468,7 +22468,7 @@
       "project": "handbrake",
       "label": "HandBrake",
       "category": "Media & design",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -22649,7 +22649,7 @@
       "project": "restic",
       "label": "restic",
       "category": "Backup & files",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -22945,7 +22945,7 @@
       "project": "borgbackup",
       "label": "BorgBackup",
       "category": "Backup & files",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -23317,7 +23317,7 @@
       "project": "rclone",
       "label": "rclone",
       "category": "Backup & files",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -23639,7 +23639,7 @@
       "project": "rsync",
       "label": "rsync",
       "category": "Backup & files",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -24165,7 +24165,7 @@
       "project": "syncthing",
       "label": "Syncthing",
       "category": "Backup & files",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -24506,7 +24506,7 @@
       "project": "duplicity",
       "label": "Duplicity",
       "category": "Backup & files",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "debian_12",
@@ -24741,7 +24741,7 @@
       "project": "filezilla",
       "label": "FileZilla",
       "category": "Backup & files",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -24948,7 +24948,7 @@
       "project": "ncdu",
       "label": "ncdu",
       "category": "Backup & files",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -25174,7 +25174,7 @@
       "project": "openssh",
       "label": "OpenSSH",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -26254,7 +26254,7 @@
       "project": "openvpn",
       "label": "OpenVPN",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -26618,7 +26618,7 @@
       "project": "wireguard-tools",
       "label": "WireGuard tools",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_9",
@@ -26887,7 +26887,7 @@
       "project": "nmap",
       "label": "Nmap",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -27274,7 +27274,7 @@
       "project": "wireshark",
       "label": "Wireshark",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_24",
@@ -27785,7 +27785,7 @@
       "project": "bind",
       "label": "BIND",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -28181,11 +28181,11 @@
         },
         {
           "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "bind9.16",
-          "visiblename": "bind9.16",
-          "version": "9.16.23",
-          "origversion": "32:9.16.23-0.22.el8_10.5",
+          "subrepo": "BaseOS",
+          "srcname": "bind",
+          "visiblename": "bind",
+          "version": "9.11.36",
+          "origversion": "32:9.11.36-16.el8_10.4",
           "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
         },
         {
@@ -28266,6 +28266,15 @@
           "srcname": "bind9.16",
           "visiblename": "bind9.16",
           "version": "9.16.23",
+          "origversion": "32:9.16.23-0.22.el8_10.5",
+          "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "bind9.16",
+          "visiblename": "bind9.16",
+          "version": "9.16.23",
           "origversion": "32:9.16.23-0.22.el8_10.6",
           "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
         },
@@ -28321,15 +28330,6 @@
           "visiblename": "bind",
           "version": "9.11.36",
           "origversion": "32:9.11.36-16.el8_10.2",
-          "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "BaseOS",
-          "srcname": "bind",
-          "visiblename": "bind",
-          "version": "9.11.36",
-          "origversion": "32:9.11.36-16.el8_10.4",
           "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
         },
         {
@@ -28475,24 +28475,6 @@
         },
         {
           "repo": "opensuse_leap_15_6",
-          "subrepo": "main/oss",
-          "srcname": "bind",
-          "visiblename": "bind",
-          "version": "9.18.24",
-          "origversion": "9.18.24-150600.1.5",
-          "summary": "Domain Name System (DNS) Server (named)"
-        },
-        {
-          "repo": "opensuse_leap_15_6",
-          "subrepo": "updates/sle",
-          "srcname": "bind",
-          "visiblename": "bind",
-          "version": "9.18.28",
-          "origversion": "9.18.28-150600.3.3.1",
-          "summary": "Domain Name System (DNS) Server (named)"
-        },
-        {
-          "repo": "opensuse_leap_15_6",
           "subrepo": "updates/sle",
           "srcname": "bind",
           "visiblename": "bind",
@@ -28507,6 +28489,24 @@
           "visiblename": "bind",
           "version": "9.18.33",
           "origversion": "9.18.33-150600.3.21.1",
+          "summary": "Domain Name System (DNS) Server (named)"
+        },
+        {
+          "repo": "opensuse_leap_15_6",
+          "subrepo": "main/oss",
+          "srcname": "bind",
+          "visiblename": "bind",
+          "version": "9.18.24",
+          "origversion": "9.18.24-150600.1.5",
+          "summary": "Domain Name System (DNS) Server (named)"
+        },
+        {
+          "repo": "opensuse_leap_15_6",
+          "subrepo": "updates/sle",
+          "srcname": "bind",
+          "visiblename": "bind",
+          "version": "9.18.28",
+          "origversion": "9.18.28-150600.3.3.1",
           "summary": "Domain Name System (DNS) Server (named)"
         },
         {
@@ -28533,6 +28533,15 @@
           "srcname": "bind9.16",
           "visiblename": "bind9.16",
           "version": "9.16.23",
+          "origversion": "32:9.16.23-0.22.el8_10.13",
+          "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
+        },
+        {
+          "repo": "rocky_8",
+          "subrepo": "AppStream",
+          "srcname": "bind9.16",
+          "visiblename": "bind9.16",
+          "version": "9.16.23",
           "origversion": "32:9.16.23-0.22.el8_10.21",
           "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
         },
@@ -28543,15 +28552,6 @@
           "visiblename": "bind9.16",
           "version": "9.16.23",
           "origversion": "32:9.16.23-0.16.el8",
-          "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
-        },
-        {
-          "repo": "rocky_8",
-          "subrepo": "BaseOS",
-          "srcname": "bind",
-          "visiblename": "bind",
-          "version": "9.11.36",
-          "origversion": "32:9.11.36-16.el8_10.16",
           "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
         },
         {
@@ -28570,15 +28570,6 @@
           "visiblename": "bind9.16",
           "version": "9.16.23",
           "origversion": "32:9.16.23-0.22.el8_10.12",
-          "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
-        },
-        {
-          "repo": "rocky_8",
-          "subrepo": "AppStream",
-          "srcname": "bind9.16",
-          "visiblename": "bind9.16",
-          "version": "9.16.23",
-          "origversion": "32:9.16.23-0.22.el8_10.13",
           "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
         },
         {
@@ -28668,6 +28659,15 @@
           "srcname": "bind",
           "visiblename": "bind",
           "version": "9.11.36",
+          "origversion": "32:9.11.36-16.el8_10.16",
+          "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
+        },
+        {
+          "repo": "rocky_8",
+          "subrepo": "BaseOS",
+          "srcname": "bind",
+          "visiblename": "bind",
+          "version": "9.11.36",
           "origversion": "32:9.11.36-16.el8_10.2",
           "summary": "The Berkeley Internet Name Domain (BIND) DNS (Domain Name System) server"
         },
@@ -28736,11 +28736,11 @@
         },
         {
           "repo": "ubuntu_24_04",
-          "subrepo": "noble-updates/main",
+          "subrepo": "noble/main",
           "srcname": "bind9",
           "visiblename": "bind9",
-          "version": "9.18.39",
-          "origversion": "1:9.18.39-0ubuntu0.24.04.9"
+          "version": "9.18.24",
+          "origversion": "1:9.18.24-0ubuntu5"
         },
         {
           "repo": "ubuntu_22_04",
@@ -28768,19 +28768,11 @@
         },
         {
           "repo": "ubuntu_24_04",
-          "subrepo": "noble/main",
+          "subrepo": "noble-updates/main",
           "srcname": "bind9",
           "visiblename": "bind9",
-          "version": "9.18.24",
-          "origversion": "1:9.18.24-0ubuntu5"
-        },
-        {
-          "repo": "ubuntu_26_04",
-          "subrepo": "resolute-updates/main",
-          "srcname": "bind9",
-          "visiblename": "bind9",
-          "version": "9.20.24",
-          "origversion": "1:9.20.24-1ubuntu0.5"
+          "version": "9.18.39",
+          "origversion": "1:9.18.39-0ubuntu0.24.04.9"
         },
         {
           "repo": "ubuntu_26_04",
@@ -28791,12 +28783,12 @@
           "origversion": "1:9.20.18-1ubuntu2"
         },
         {
-          "repo": "ubuntu_26_10",
-          "subrepo": "stonking/main",
+          "repo": "ubuntu_26_04",
+          "subrepo": "resolute-updates/main",
           "srcname": "bind9",
           "visiblename": "bind9",
           "version": "9.20.24",
-          "origversion": "1:9.20.24-1ubuntu3"
+          "origversion": "1:9.20.24-1ubuntu0.5"
         },
         {
           "repo": "ubuntu_26_10",
@@ -28805,6 +28797,14 @@
           "visiblename": "bind9",
           "version": "9.20.24",
           "origversion": "1:9.20.24-1ubuntu3.1"
+        },
+        {
+          "repo": "ubuntu_26_10",
+          "subrepo": "stonking/main",
+          "srcname": "bind9",
+          "visiblename": "bind9",
+          "version": "9.20.24",
+          "origversion": "1:9.20.24-1ubuntu3"
         }
       ]
     },
@@ -28812,7 +28812,7 @@
       "project": "unbound",
       "label": "Unbound",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -29509,7 +29509,7 @@
       "project": "dnsmasq",
       "label": "dnsmasq",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -29878,6 +29878,14 @@
         },
         {
           "repo": "debian_13",
+          "subrepo": "trixie-security/main",
+          "srcname": "dnsmasq",
+          "visiblename": "dnsmasq",
+          "version": "2.91",
+          "origversion": "2.91-1+deb13u1"
+        },
+        {
+          "repo": "debian_13",
           "subrepo": "trixie/main",
           "srcname": "dnsmasq",
           "visiblename": "dnsmasq",
@@ -29885,12 +29893,13 @@
           "origversion": "2.91-1+deb13u2"
         },
         {
-          "repo": "debian_13",
-          "subrepo": "trixie-security/main",
+          "repo": "fedora_44",
+          "subrepo": "release",
           "srcname": "dnsmasq",
           "visiblename": "dnsmasq",
-          "version": "2.91",
-          "origversion": "2.91-1+deb13u1"
+          "version": "2.92",
+          "origversion": "2.92-4.fc44",
+          "summary": "A lightweight DHCP/caching DNS server"
         },
         {
           "repo": "fedora_44",
@@ -29902,13 +29911,13 @@
           "summary": "A lightweight DHCP/caching DNS server"
         },
         {
-          "repo": "fedora_44",
-          "subrepo": "release",
+          "repo": "opensuse_leap_15_6",
+          "subrepo": "main/oss",
           "srcname": "dnsmasq",
           "visiblename": "dnsmasq",
-          "version": "2.92",
-          "origversion": "2.92-4.fc44",
-          "summary": "A lightweight DHCP/caching DNS server"
+          "version": "2.86",
+          "origversion": "2.86-150400.14.3",
+          "summary": "DNS Forwarder and DHCP Server"
         },
         {
           "repo": "opensuse_leap_15_6",
@@ -29935,15 +29944,6 @@
           "visiblename": "dnsmasq",
           "version": "2.90",
           "origversion": "2.90-150400.16.9.1",
-          "summary": "DNS Forwarder and DHCP Server"
-        },
-        {
-          "repo": "opensuse_leap_15_6",
-          "subrepo": "main/oss",
-          "srcname": "dnsmasq",
-          "visiblename": "dnsmasq",
-          "version": "2.86",
-          "origversion": "2.86-150400.14.3",
           "summary": "DNS Forwarder and DHCP Server"
         },
         {
@@ -29993,14 +29993,6 @@
         },
         {
           "repo": "ubuntu_22_04",
-          "subrepo": "jammy-updates/main",
-          "srcname": "dnsmasq",
-          "visiblename": "dnsmasq",
-          "version": "2.91",
-          "origversion": "2.91-0ubuntu0.22.04.2"
-        },
-        {
-          "repo": "ubuntu_22_04",
           "subrepo": "jammy/main",
           "srcname": "dnsmasq",
           "visiblename": "dnsmasq",
@@ -30008,12 +30000,12 @@
           "origversion": "2.86-1.1"
         },
         {
-          "repo": "ubuntu_24_04",
-          "subrepo": "noble/main",
+          "repo": "ubuntu_22_04",
+          "subrepo": "jammy-updates/main",
           "srcname": "dnsmasq",
           "visiblename": "dnsmasq",
-          "version": "2.90",
-          "origversion": "2.90-2build2"
+          "version": "2.91",
+          "origversion": "2.91-0ubuntu0.22.04.2"
         },
         {
           "repo": "ubuntu_24_04",
@@ -30022,6 +30014,14 @@
           "visiblename": "dnsmasq",
           "version": "2.91",
           "origversion": "2.91-0ubuntu0.24.04.2"
+        },
+        {
+          "repo": "ubuntu_24_04",
+          "subrepo": "noble/main",
+          "srcname": "dnsmasq",
+          "visiblename": "dnsmasq",
+          "version": "2.90",
+          "origversion": "2.90-2build2"
         },
         {
           "repo": "ubuntu_26_04",
@@ -30045,7 +30045,7 @@
       "project": "curl",
       "label": "curl",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_23",
@@ -30892,7 +30892,7 @@
       "project": "wget",
       "label": "Wget",
       "category": "Network & security",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "void_x86_64",
@@ -31448,7 +31448,7 @@
       "project": "git",
       "label": "Git",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -32542,7 +32542,7 @@
       "project": "python",
       "label": "Python",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_9",
@@ -36979,7 +36979,7 @@
       "project": "nodejs",
       "label": "Node.js",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -37561,8 +37561,8 @@
           "subrepo": "AppStream",
           "srcname": "nodejs",
           "visiblename": "nodejs",
-          "version": "20.19.1",
-          "origversion": "1:20.19.1-1.module_el8.10.0+3987+dbda4426",
+          "version": "18.20.4",
+          "origversion": "1:18.20.4-1.module_el8.10.0+3890+5a092792",
           "summary": "JavaScript runtime"
         },
         {
@@ -37570,8 +37570,8 @@
           "subrepo": "AppStream",
           "srcname": "nodejs",
           "visiblename": "nodejs",
-          "version": "20.19.2",
-          "origversion": "1:20.19.2-1.module_el8.10.0+4007+01f7d99b",
+          "version": "18.20.6",
+          "origversion": "1:18.20.6-1.module_el8.10.0+3960+fcfbf683",
           "summary": "JavaScript runtime"
         },
         {
@@ -37579,8 +37579,8 @@
           "subrepo": "AppStream",
           "srcname": "nodejs",
           "visiblename": "nodejs",
-          "version": "20.19.5",
-          "origversion": "1:20.19.5-1.module_el8.10.0+4052+50489aa3",
+          "version": "18.20.6",
+          "origversion": "1:18.20.6-2.module_el8.10.0+3981+9d9e8bea",
           "summary": "JavaScript runtime"
         },
         {
@@ -37588,8 +37588,8 @@
           "subrepo": "AppStream",
           "srcname": "nodejs",
           "visiblename": "nodejs",
-          "version": "20.20.0",
-          "origversion": "1:20.20.0-1.module_el8.10.0+4111+3e08a68a",
+          "version": "18.20.8",
+          "origversion": "1:18.20.8-1.module_el8.10.0+4015+60c10815",
           "summary": "JavaScript runtime"
         },
         {
@@ -37597,8 +37597,44 @@
           "subrepo": "AppStream",
           "srcname": "nodejs",
           "visiblename": "nodejs",
-          "version": "20.20.2",
-          "origversion": "1:20.20.2-1.module_el8.10.0+4165+3f200bda",
+          "version": "20.12.2",
+          "origversion": "1:20.12.2-2.module_el8.9.0+3827+11b91f3e",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "20.16.0",
+          "origversion": "1:20.16.0-1.module_el8.10.0+3882+e12e42db",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "20.18.2",
+          "origversion": "1:20.18.2-1.module_el8.10.0+3958+472a6467",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "16.20.2",
+          "origversion": "1:16.20.2-4.module_el8.9.0+3747+ead8229c",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "18.20.2",
+          "origversion": "1:18.20.2-1.module_el8.9.0+3828+c9fa9644",
           "summary": "JavaScript runtime"
         },
         {
@@ -37669,89 +37705,53 @@
           "subrepo": "AppStream",
           "srcname": "nodejs",
           "visiblename": "nodejs",
-          "version": "16.20.2",
-          "origversion": "1:16.20.2-4.module_el8.9.0+3747+ead8229c",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
-          "version": "18.20.2",
-          "origversion": "1:18.20.2-1.module_el8.9.0+3828+c9fa9644",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
-          "version": "18.20.4",
-          "origversion": "1:18.20.4-1.module_el8.10.0+3890+5a092792",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
-          "version": "18.20.6",
-          "origversion": "1:18.20.6-1.module_el8.10.0+3960+fcfbf683",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
-          "version": "18.20.6",
-          "origversion": "1:18.20.6-2.module_el8.10.0+3981+9d9e8bea",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
-          "version": "18.20.8",
-          "origversion": "1:18.20.8-1.module_el8.10.0+4015+60c10815",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
-          "version": "20.12.2",
-          "origversion": "1:20.12.2-2.module_el8.9.0+3827+11b91f3e",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
-          "version": "20.16.0",
-          "origversion": "1:20.16.0-1.module_el8.10.0+3882+e12e42db",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
-          "version": "20.18.2",
-          "origversion": "1:20.18.2-1.module_el8.10.0+3958+472a6467",
-          "summary": "JavaScript runtime"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "AppStream",
-          "srcname": "nodejs",
-          "visiblename": "nodejs",
           "version": "20.18.2",
           "origversion": "1:20.18.2-3.module_el8.10.0+3982+85c136aa",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "20.19.1",
+          "origversion": "1:20.19.1-1.module_el8.10.0+3987+dbda4426",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "20.19.2",
+          "origversion": "1:20.19.2-1.module_el8.10.0+4007+01f7d99b",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "20.19.5",
+          "origversion": "1:20.19.5-1.module_el8.10.0+4052+50489aa3",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "20.20.0",
+          "origversion": "1:20.20.0-1.module_el8.10.0+4111+3e08a68a",
+          "summary": "JavaScript runtime"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "AppStream",
+          "srcname": "nodejs",
+          "visiblename": "nodejs",
+          "version": "20.20.2",
+          "origversion": "1:20.20.2-1.module_el8.10.0+4165+3f200bda",
           "summary": "JavaScript runtime"
         },
         {
@@ -38740,7 +38740,7 @@
       "project": "go",
       "label": "Go",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -40487,7 +40487,7 @@
       "project": "rust",
       "label": "Rust",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -42496,7 +42496,7 @@
       "project": "gcc",
       "label": "GCC",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "debian_12",
@@ -49233,7 +49233,7 @@
       "project": "cmake",
       "label": "CMake",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -49710,7 +49710,7 @@
       "project": "php",
       "label": "PHP",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -57380,7 +57380,7 @@
       "project": "ruby",
       "label": "Ruby",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -58499,7 +58499,7 @@
       "project": "neovim",
       "label": "Neovim",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -58716,7 +58716,7 @@
       "project": "vim",
       "label": "Vim",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_23",
@@ -58848,15 +58848,6 @@
           "repo": "arch",
           "subrepo": "extra",
           "srcname": "vim",
-          "visiblename": "vim",
-          "version": "9.2.1453",
-          "origversion": "9.2.1453-1",
-          "summary": "Vi Improved, a highly configurable, improved version of the vi text editor"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "vim",
           "visiblename": "vim-runtime",
           "version": "9.2.1453",
           "origversion": "9.2.1453-1",
@@ -58870,6 +58861,15 @@
           "version": "9.2.1453",
           "origversion": "9.2.1453-1",
           "summary": "Vi Improved, a highly configurable, improved version of the vi text editor (with advanced features, such as a GUI)"
+        },
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "vim",
+          "visiblename": "vim",
+          "version": "9.2.1453",
+          "origversion": "9.2.1453-1",
+          "summary": "Vi Improved, a highly configurable, improved version of the vi text editor"
         },
         {
           "repo": "debian_unstable",
@@ -58951,6 +58951,24 @@
           "repo": "void_x86_64",
           "subrepo": "x86_64",
           "srcname": "vim",
+          "visiblename": "gvim",
+          "version": "9.2.1031",
+          "origversion": "9.2.1031_1",
+          "summary": "Vim editor (vi clone) - GTK+ GUI"
+        },
+        {
+          "repo": "void_x86_64",
+          "subrepo": "x86_64",
+          "srcname": "vim",
+          "visiblename": "gvim-huge",
+          "version": "9.2.1031",
+          "origversion": "9.2.1031_1",
+          "summary": "Vim editor (vi clone) - GTK+ GUI - Huge (all features enabled)"
+        },
+        {
+          "repo": "void_x86_64",
+          "subrepo": "x86_64",
+          "srcname": "vim",
           "visiblename": "vim",
           "version": "9.2.1031",
           "origversion": "9.2.1031_1",
@@ -59000,24 +59018,6 @@
           "version": "9.2.1031",
           "origversion": "9.2.1031_1",
           "summary": "Make a hexdump or do the reverse"
-        },
-        {
-          "repo": "void_x86_64",
-          "subrepo": "x86_64",
-          "srcname": "vim",
-          "visiblename": "gvim",
-          "version": "9.2.1031",
-          "origversion": "9.2.1031_1",
-          "summary": "Vim editor (vi clone) - GTK+ GUI"
-        },
-        {
-          "repo": "void_x86_64",
-          "subrepo": "x86_64",
-          "srcname": "vim",
-          "visiblename": "gvim-huge",
-          "version": "9.2.1031",
-          "origversion": "9.2.1031_1",
-          "summary": "Vim editor (vi clone) - GTK+ GUI - Huge (all features enabled)"
         },
         {
           "repo": "almalinux_8",
@@ -59511,8 +59511,17 @@
       "project": "emacs",
       "label": "Emacs",
       "category": "Development",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
+        {
+          "repo": "arch",
+          "subrepo": "extra",
+          "srcname": "emacs",
+          "visiblename": "emacs-wayland",
+          "version": "31.1",
+          "origversion": "31.1-2",
+          "summary": "The extensible, customizable, self-documenting real-time display editor with PGTK enabled"
+        },
         {
           "repo": "arch",
           "subrepo": "extra",
@@ -59530,15 +59539,6 @@
           "version": "31.1",
           "origversion": "31.1-2",
           "summary": "The extensible, customizable, self-documenting real-time display editor"
-        },
-        {
-          "repo": "arch",
-          "subrepo": "extra",
-          "srcname": "emacs",
-          "visiblename": "emacs-wayland",
-          "version": "31.1",
-          "origversion": "31.1-2",
-          "summary": "The extensible, customizable, self-documenting real-time display editor with PGTK enabled"
         },
         {
           "repo": "debian_unstable",
@@ -59645,6 +59645,24 @@
           "summary": "GNU Emacs editor - X11 version"
         },
         {
+          "repo": "almalinux_9",
+          "subrepo": "AppStream",
+          "srcname": "emacs",
+          "visiblename": "emacs",
+          "version": "27.2",
+          "origversion": "1:27.2-18.el9_9.1",
+          "summary": "GNU Emacs text editor"
+        },
+        {
+          "repo": "almalinux_8",
+          "subrepo": "BaseOS",
+          "srcname": "emacs",
+          "visiblename": "emacs",
+          "version": "26.1",
+          "origversion": "1:26.1-15.el8_10.5",
+          "summary": "GNU Emacs text editor"
+        },
+        {
           "repo": "almalinux_8",
           "subrepo": "BaseOS",
           "srcname": "emacs",
@@ -59695,25 +59713,7 @@
           "srcname": "emacs",
           "visiblename": "emacs",
           "version": "26.1",
-          "origversion": "1:26.1-15.el8_10.5",
-          "summary": "GNU Emacs text editor"
-        },
-        {
-          "repo": "almalinux_8",
-          "subrepo": "BaseOS",
-          "srcname": "emacs",
-          "visiblename": "emacs",
-          "version": "26.1",
           "origversion": "1:26.1-15.el8_10",
-          "summary": "GNU Emacs text editor"
-        },
-        {
-          "repo": "almalinux_9",
-          "subrepo": "AppStream",
-          "srcname": "emacs",
-          "visiblename": "emacs",
-          "version": "27.2",
-          "origversion": "1:27.2-18.el9_9.1",
           "summary": "GNU Emacs text editor"
         },
         {
@@ -60200,7 +60200,7 @@
       "project": "jq",
       "label": "jq",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -60574,7 +60574,7 @@
       "project": "ripgrep",
       "label": "ripgrep",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -60844,7 +60844,7 @@
       "project": "fzf",
       "label": "fzf",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -61097,20 +61097,20 @@
         },
         {
           "repo": "fedora_44",
-          "subrepo": "updates",
-          "srcname": "fzf",
-          "visiblename": "fzf",
-          "version": "0.75.0",
-          "origversion": "0.75.0-2.fc44",
-          "summary": "A command-line fuzzy finder written in Go"
-        },
-        {
-          "repo": "fedora_44",
           "subrepo": "release",
           "srcname": "fzf",
           "visiblename": "fzf",
           "version": "0.67.0",
           "origversion": "0.67.0-1.fc44",
+          "summary": "A command-line fuzzy finder written in Go"
+        },
+        {
+          "repo": "fedora_44",
+          "subrepo": "updates",
+          "srcname": "fzf",
+          "visiblename": "fzf",
+          "version": "0.75.0",
+          "origversion": "0.75.0-2.fc44",
           "summary": "A command-line fuzzy finder written in Go"
         },
         {
@@ -61132,6 +61132,15 @@
           "summary": "A command-line fuzzy finder written in Go"
         },
         {
+          "repo": "void_x86_64",
+          "subrepo": "x86_64",
+          "srcname": "fzf",
+          "visiblename": "fzf",
+          "version": "0.76.0",
+          "origversion": "0.76.0_1",
+          "summary": "Command-line fuzzy finder"
+        },
+        {
           "repo": "opensuse_leap_15_6",
           "subrepo": "main/oss",
           "srcname": "fzf",
@@ -61151,14 +61160,6 @@
         },
         {
           "repo": "ubuntu_22_04",
-          "subrepo": "jammy-updates/universe",
-          "srcname": "fzf",
-          "visiblename": "fzf",
-          "version": "0.29.0",
-          "origversion": "0.29.0-1ubuntu0.1"
-        },
-        {
-          "repo": "ubuntu_22_04",
           "subrepo": "jammy/universe",
           "srcname": "fzf",
           "visiblename": "fzf",
@@ -61166,12 +61167,12 @@
           "origversion": "0.29.0-1"
         },
         {
-          "repo": "ubuntu_24_04",
-          "subrepo": "noble/universe",
+          "repo": "ubuntu_22_04",
+          "subrepo": "jammy-updates/universe",
           "srcname": "fzf",
           "visiblename": "fzf",
-          "version": "0.44.1",
-          "origversion": "0.44.1-1"
+          "version": "0.29.0",
+          "origversion": "0.29.0-1ubuntu0.1"
         },
         {
           "repo": "ubuntu_24_04",
@@ -61180,6 +61181,14 @@
           "visiblename": "fzf",
           "version": "0.44.1",
           "origversion": "0.44.1-1ubuntu0.3"
+        },
+        {
+          "repo": "ubuntu_24_04",
+          "subrepo": "noble/universe",
+          "srcname": "fzf",
+          "visiblename": "fzf",
+          "version": "0.44.1",
+          "origversion": "0.44.1-1"
         },
         {
           "repo": "ubuntu_26_04",
@@ -61196,15 +61205,6 @@
           "visiblename": "fzf",
           "version": "0.74.1",
           "origversion": "0.74.1-1"
-        },
-        {
-          "repo": "void_x86_64",
-          "subrepo": "x86_64",
-          "srcname": "fzf",
-          "visiblename": "fzf",
-          "version": "0.76.0",
-          "origversion": "0.76.0_1",
-          "summary": "Command-line fuzzy finder"
         }
       ]
     },
@@ -61212,7 +61212,7 @@
       "project": "tmux",
       "label": "tmux",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -61480,8 +61480,26 @@
       "project": "zsh",
       "label": "Zsh",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
+        {
+          "repo": "almalinux_9",
+          "subrepo": "BaseOS",
+          "srcname": "zsh",
+          "visiblename": "zsh",
+          "version": "5.8",
+          "origversion": "5.8-9.el9",
+          "summary": "Powerful interactive shell"
+        },
+        {
+          "repo": "alpine_3_23",
+          "subrepo": "main",
+          "srcname": "zsh",
+          "visiblename": "zfs-zsh-completion",
+          "version": "5.9",
+          "origversion": "5.9-r6",
+          "summary": "Zsh completions for zfs"
+        },
         {
           "repo": "alpine_3_22",
           "subrepo": "main",
@@ -61778,15 +61796,6 @@
           "version": "5.9",
           "origversion": "5.9-r6",
           "summary": "Zsh completions for tmux"
-        },
-        {
-          "repo": "alpine_3_23",
-          "subrepo": "main",
-          "srcname": "zsh",
-          "visiblename": "zfs-zsh-completion",
-          "version": "5.9",
-          "origversion": "5.9-r6",
-          "summary": "Zsh completions for zfs"
         },
         {
           "repo": "alpine_3_23",
@@ -62027,8 +62036,8 @@
           "subrepo": "extra",
           "srcname": "zsh",
           "visiblename": "zsh-doc",
-          "version": "5.9.2",
-          "origversion": "5.9.2-1",
+          "version": "5.9.3",
+          "origversion": "5.9.3-1",
           "summary": "Info, HTML and PDF format of the ZSH documentation"
         },
         {
@@ -62036,8 +62045,8 @@
           "subrepo": "extra",
           "srcname": "zsh",
           "visiblename": "zsh",
-          "version": "5.9.2",
-          "origversion": "5.9.2-1",
+          "version": "5.9.3",
+          "origversion": "5.9.3-1",
           "summary": "A very advanced and programmable command interpreter (shell) for UNIX"
         },
         {
@@ -62160,15 +62169,6 @@
           "summary": "Powerful interactive shell"
         },
         {
-          "repo": "almalinux_9",
-          "subrepo": "BaseOS",
-          "srcname": "zsh",
-          "visiblename": "zsh",
-          "version": "5.8",
-          "origversion": "5.8-9.el9",
-          "summary": "Powerful interactive shell"
-        },
-        {
           "repo": "opensuse_leap_15_6",
           "subrepo": "main/oss",
           "srcname": "zsh",
@@ -62201,7 +62201,7 @@
       "project": "fish",
       "label": "Fish",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -62463,7 +62463,7 @@
       "project": "htop",
       "label": "htop",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -62653,7 +62653,7 @@
       "project": "btop",
       "label": "btop",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -62834,7 +62834,7 @@
       "project": "podman",
       "label": "Podman",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -64102,7 +64102,7 @@
       "project": "ansible",
       "label": "Ansible",
       "category": "Terminal & admin",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
@@ -64364,7 +64364,7 @@
       "project": "postgresql",
       "label": "PostgreSQL",
       "category": "Servers & databases",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -67625,7 +67625,7 @@
       "project": "mariadb",
       "label": "MariaDB",
       "category": "Servers & databases",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -68908,7 +68908,7 @@
       "project": "sqlite",
       "label": "SQLite",
       "category": "Servers & databases",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "arch",
@@ -69526,7 +69526,7 @@
       "project": "redis",
       "label": "Redis",
       "category": "Servers & databases",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "almalinux_8",
@@ -70071,7 +70071,7 @@
       "project": "nginx",
       "label": "nginx",
       "category": "Servers & databases",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_24",
@@ -72451,7 +72451,7 @@
       "project": "apache",
       "label": "Apache HTTP Server",
       "category": "Servers & databases",
-      "checked_at": "2026-12-19T10:36:29Z",
+      "checked_at": "2026-12-19T14:27:11Z",
       "packages": [
         {
           "repo": "alpine_3_22",
