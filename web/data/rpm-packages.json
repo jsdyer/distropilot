@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T16:02:13Z",
+  "checked_at": "2026-12-23T10:36:48Z",
   "names": [
     "bash",
     "bind",
@@ -1030,7 +1030,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-21T23:21:23Z",
+          "published": "2026-12-23T07:43:19Z",
           "packages": {
             "bash": [
               {
@@ -1090,9 +1090,9 @@
               {
                 "epoch": "0",
                 "version": "5.14.0",
-                "release": "741.37.1.el9_9",
+                "release": "741.38.1.el9_9",
                 "arch": "x86_64",
-                "built": "2026-12-17T15:35:34Z"
+                "built": "2026-12-22T14:40:51Z"
               }
             ],
             "openssh-server": [
@@ -1144,9 +1144,9 @@
               {
                 "epoch": "0",
                 "version": "252",
-                "release": "79.el9_9.1.rocky.0.1",
+                "release": "79.el9_9.4.rocky.0.1",
                 "arch": "x86_64",
-                "built": "2026-11-20T11:58:34Z"
+                "built": "2026-12-23T00:34:52Z"
               }
             ],
             "tar": [
@@ -1180,7 +1180,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-21T23:20:53Z",
+          "published": "2026-12-23T07:42:35Z",
           "packages": {
             "bind": [
               {
@@ -1627,7 +1627,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-22T09:37:16Z",
+          "published": "2026-12-23T05:13:38Z",
           "packages": {
             "bash": [
               {
@@ -1748,9 +1748,9 @@
               {
                 "epoch": "0",
                 "version": "257",
-                "release": "33.el10.rocky.0.1",
+                "release": "33.el10_3.4.rocky.0.1",
                 "arch": "x86_64",
-                "built": "2026-09-22T15:10:04Z"
+                "built": "2026-12-22T21:03:51Z"
               }
             ],
             "tar": [
@@ -1784,7 +1784,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-22T09:36:16Z",
+          "published": "2026-12-23T05:12:44Z",
           "packages": {
             "bind": [
               {
