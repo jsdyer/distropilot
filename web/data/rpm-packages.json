@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T10:36:48Z",
+  "checked_at": "2026-12-23T15:55:38Z",
   "names": [
     "bash",
     "bind",
@@ -46,7 +46,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-22T13:01:54Z",
+          "published": "2026-12-23T08:54:27Z",
           "packages": {
             "bash": [
               {
@@ -178,9 +178,9 @@
               {
                 "epoch": "0",
                 "version": "252",
-                "release": "79.el9_9.1.alma.1",
+                "release": "79.el9_9.4.alma.1",
                 "arch": "x86_64",
-                "built": "2026-11-19T22:36:43Z"
+                "built": "2026-12-23T02:35:58Z"
               }
             ],
             "tar": [
@@ -214,7 +214,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-22T13:01:40Z",
+          "published": "2026-12-23T08:54:13Z",
           "packages": {
             "bind": [
               {
@@ -345,16 +345,16 @@
               {
                 "epoch": "1",
                 "version": "24.24.0",
-                "release": "1.module_el9.9.0+400+4dcce86c",
+                "release": "2.module_el9.9.0+401+5e0b65dd",
                 "arch": "x86_64",
-                "built": "2026-12-21T09:45:13Z"
+                "built": "2026-12-23T02:35:49Z"
               },
               {
                 "epoch": "1",
-                "version": "26.15.0",
-                "release": "1.module_el9.9.0+384+68901cd1",
+                "version": "26.15.1",
+                "release": "2.module_el9.9.0+402+a50ff011",
                 "arch": "x86_64",
-                "built": "2026-12-17T11:15:48Z"
+                "built": "2026-12-23T02:35:25Z"
               },
               {
                 "epoch": "1",
@@ -652,7 +652,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/10/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-22T13:05:13Z",
+          "published": "2026-12-23T13:02:41Z",
           "packages": {
             "bash": [
               {
@@ -719,9 +719,9 @@
               {
                 "epoch": "0",
                 "version": "6.12.0",
-                "release": "264.28.1.el10_3",
+                "release": "264.29.1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-12-18T08:48:12Z"
+                "built": "2026-12-22T07:49:52Z"
               }
             ],
             "openssh-server": [
@@ -773,9 +773,9 @@
               {
                 "epoch": "0",
                 "version": "257",
-                "release": "33.el10.alma.2",
+                "release": "33.el10_3.4.alma.1",
                 "arch": "x86_64",
-                "built": "2026-09-07T13:33:41Z"
+                "built": "2026-12-23T02:37:52Z"
               }
             ],
             "tar": [
@@ -809,7 +809,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-22T13:05:05Z",
+          "published": "2026-12-23T13:02:28Z",
           "packages": {
             "bind": [
               {
@@ -989,18 +989,18 @@
               {
                 "epoch": "0",
                 "version": "3.46.1",
-                "release": "7.el10_3",
+                "release": "8.el10_3",
                 "arch": "x86_64",
-                "built": "2026-12-01T01:11:17Z"
+                "built": "2026-12-21T20:42:46Z"
               }
             ],
             "valkey": [
               {
                 "epoch": "0",
-                "version": "8.1.12",
+                "version": "8.1.13",
                 "release": "1.el10_3",
                 "arch": "x86_64",
-                "built": "2026-12-08T15:37:55Z"
+                "built": "2026-12-22T13:56:25Z"
               }
             ],
             "vim-enhanced": [
