@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T15:55:38Z",
+  "checked_at": "2026-12-24T10:32:45Z",
   "names": [
     "bash",
     "bind",
@@ -46,7 +46,7 @@
       "sections": {
         "BaseOS": {
           "source": "https://repo.almalinux.org/almalinux/9/BaseOS/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-23T08:54:27Z",
+          "published": "2026-12-23T20:58:37Z",
           "packages": {
             "bash": [
               {
@@ -214,7 +214,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-23T08:54:13Z",
+          "published": "2026-12-23T20:58:26Z",
           "packages": {
             "bind": [
               {
@@ -809,7 +809,7 @@
         },
         "AppStream": {
           "source": "https://repo.almalinux.org/almalinux/10/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-23T13:02:28Z",
+          "published": "2026-12-23T16:34:28Z",
           "packages": {
             "bind": [
               {
@@ -1180,7 +1180,7 @@
         },
         "AppStream": {
           "source": "https://dl.rockylinux.org/pub/rocky/9/AppStream/x86_64/os/repodata/repomd.xml",
-          "published": "2026-12-23T07:42:35Z",
+          "published": "2026-12-23T18:06:10Z",
           "packages": {
             "bind": [
               {
@@ -1327,16 +1327,16 @@
               {
                 "epoch": "1",
                 "version": "24.24.0",
-                "release": "1.module+el9.9.0+40554+a33ae62b",
+                "release": "2.module+el9.9.0+40557+c6f058e9",
                 "arch": "x86_64",
-                "built": "2026-12-21T09:47:45Z"
+                "built": "2026-12-23T10:11:00Z"
               },
               {
                 "epoch": "1",
-                "version": "26.15.0",
-                "release": "1.module+el9.9.0+40550+52fca713",
+                "version": "26.15.1",
+                "release": "2.module+el9.9.0+40556+9bb81c96",
                 "arch": "x86_64",
-                "built": "2026-12-17T20:03:10Z"
+                "built": "2026-12-23T10:10:37Z"
               },
               {
                 "epoch": "1",
