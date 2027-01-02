@@ -264,7 +264,7 @@
   ],
   "max_projects": 30,
   "max_repositories": 6,
-  "api_base": "https://coolcode-visitor-api.jeffdyer.workers.dev/api/distropilot",
+  "api_base": "https://api.coolcode.ca/api/distropilot",
   "project_info": {
     "firefox": {
       "label": "Firefox",

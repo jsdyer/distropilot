@@ -60,7 +60,7 @@ Rolling-policy sources: [Arch](https://archlinux.org/about/), [openSUSE](https:/
 
 ## Privacy and API setup
 
-No API key is required in this repository. Live project lookups use `https://coolcode-visitor-api.jeffdyer.workers.dev/api/distropilot/project?name=...`, configured in `config/catalogue.json`. Its contract is `{ "fetched_at": "ISO timestamp", "data": [Repology package records] }`. Only the project identifier leaves the page. The gateway caches requests, enforces the upstream request interval and returns `429` with `Retry-After` when busy. Previously loaded evidence is retained on failure. Gateway deployment is managed separately by the CoolCode hub.
+No API key is required in this repository. Live project lookups use `https://api.coolcode.ca/api/distropilot/project?name=...`, configured in `config/catalogue.json`. Its contract is `{ "fetched_at": "ISO timestamp", "data": [Repology package records] }`. Only the project identifier leaves the page. The gateway caches requests, enforces the upstream request interval and returns `429` with `Retry-After` when busy. Previously loaded evidence is retained on failure. Gateway deployment is managed separately by the CoolCode hub.
 
 The app fetches its published capture from this site. Selection, notes and imported plans stay on the visitor's device. Explicit saved plans use `coolcode:distropilot:plan` in localStorage. The standard CoolCode aggregate visit counter also runs. No private API key belongs in `web/`, repository variables, generated JSON or frontend code.
 
